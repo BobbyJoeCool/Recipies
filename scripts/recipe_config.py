@@ -26,6 +26,8 @@ CATEGORIES = [
 # and to the "tags" enum in recipe.schema.json.
 TAGS = {
     "sourdough": "Sourdough",
+    "active-starter": "Active starter",
+    "discard": "Discard",
     "high-protein": "High protein",
 }
 
@@ -33,4 +35,6 @@ TAGS = {
 STATIC_FILES = [
     "index.html", "add.html", "styles.css",
     "config.js", "render.js", "app.js", "add.js", ".nojekyll",
+    "icons/favicon.svg", "icons/favicon-32.png", "icons/apple-touch-icon.png",
+    "icons/icon-192.png", "icons/icon-512.png", "manifest.webmanifest",
 ]

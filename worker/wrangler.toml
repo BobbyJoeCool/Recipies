@@ -1,0 +1,29 @@
+# Cloudflare Worker that emails Add-a-recipe submissions through Resend.
+#
+# Secrets (never put these in this file; the repo is public):
+#   npx wrangler secret put PASSCODE        # the family passcode people type on the page
+#   npx wrangler secret put TO_ADDRESS      # where submissions go
+#   npx wrangler secret put RESEND_API_KEY  # Resend API key (sending access only)
+
+name = "family-recipe-submit"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+[vars]
+# Must be on the domain verified in Resend. A subdomain keeps it clear of the
+# main domain's iCloud mail records.
+FROM_ADDRESS = "recipes@mail.bobbyjoecool.dev"
+# Pages allowed to submit (comma-separated, exact origins).
+ALLOWED_ORIGINS = "https://recipes.bobbyjoecool.dev,http://localhost:8000"
+
+# Slows down passcode guessing: 10 submissions per minute per IP address.
+[[ratelimits]]
+name = "SUBMIT_LIMITER"
+namespace_id = "4271"
+
+  [ratelimits.simple]
+  limit = 10
+  period = 60
+
+[observability]
+enabled = true

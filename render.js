@@ -6,7 +6,7 @@ window.RecipeRender = (() => {
     String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 
   // Labels for recipe tags. Replaced by data/tags.json when loadTags() runs.
-  let TAG_LABELS = { sourdough: 'Sourdough', 'high-protein': 'High protein' };
+  let TAG_LABELS = { sourdough: 'Sourdough', 'active-starter': 'Active starter', discard: 'Discard', 'high-protein': 'High protein' };
   const tagLabel = (t) => TAG_LABELS[t] || t;
   const tagBadgesHTML = (tags, cls = '') => (tags && tags.length)
     ? `<div class="badges ${cls}">${tags.map((t) => `<span class="badge badge-tag" data-tag="${esc(t)}">${esc(tagLabel(t))}</span>`).join('')}</div>`

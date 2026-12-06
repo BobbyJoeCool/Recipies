@@ -12,6 +12,10 @@
   --preheat-ink: #fff;
   --tag-sourdough: #f1dfba;
   --tag-sourdough-ink: #6b4a12;
+  --tag-active-starter: #f6d6c6;
+  --tag-active-starter-ink: #7a2e12;
+  --tag-discard: #e4ddcf;
+  --tag-discard-ink: #4f4636;
   --tag-high-protein: #d6ead8;
   --tag-high-protein-ink: #24572f;
   --shadow: 0 1px 2px rgba(60, 40, 20, .06), 0 4px 14px rgba(60, 40, 20, .06);
@@ -36,6 +40,10 @@
     --preheat-ink: #1c1815;
     --tag-sourdough: #4a3a1c;
     --tag-sourdough-ink: #f1d28f;
+    --tag-active-starter: #4a2618;
+    --tag-active-starter-ink: #f2b39a;
+    --tag-discard: #38332a;
+    --tag-discard-ink: #d6ccb8;
     --tag-high-protein: #22392a;
     --tag-high-protein-ink: #9fd6aa;
     --shadow: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 14px rgba(0, 0, 0, .25);
@@ -55,6 +63,7 @@ code { font-size: .9em; background: var(--badge); padding: .1em .35em; border-ra
 
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
 /* ---------- Header ---------- */
 .site-header { padding: 48px 0 28px; text-align: center; }
@@ -98,6 +107,8 @@ code { font-size: .9em; background: var(--badge); padding: .1em .35em; border-ra
 .filter-label { flex: none; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-soft); font-weight: 600; }
 .chip-tag[aria-pressed="true"] { border-color: transparent; }
 .chip-tag[data-tag="sourdough"][aria-pressed="true"] { background: var(--tag-sourdough-ink); color: var(--paper); }
+.chip-tag[data-tag="active-starter"][aria-pressed="true"] { background: var(--tag-active-starter-ink); color: var(--paper); }
+.chip-tag[data-tag="discard"][aria-pressed="true"] { background: var(--tag-discard-ink); color: var(--paper); }
 .chip-tag[data-tag="high-protein"][aria-pressed="true"] { background: var(--tag-high-protein-ink); color: var(--paper); }
 .chip-tag[aria-pressed="true"] .tag-dot { background: var(--paper); }
 .chip-tag .tag-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: 1px; }
@@ -121,8 +132,12 @@ code { font-size: .9em; background: var(--badge); padding: .1em .35em; border-ra
 .badge-preheat { background: var(--preheat); color: var(--preheat-ink); }
 .badge-tag { background: var(--badge); color: var(--ink); }
 .badge-tag[data-tag="sourdough"], .tag-dot[data-tag="sourdough"] { background: var(--tag-sourdough); color: var(--tag-sourdough-ink); }
+.badge-tag[data-tag="active-starter"], .tag-dot[data-tag="active-starter"] { background: var(--tag-active-starter); color: var(--tag-active-starter-ink); }
+.badge-tag[data-tag="discard"], .tag-dot[data-tag="discard"] { background: var(--tag-discard); color: var(--tag-discard-ink); }
 .badge-tag[data-tag="high-protein"], .tag-dot[data-tag="high-protein"] { background: var(--tag-high-protein); color: var(--tag-high-protein-ink); }
 .tag-dot[data-tag="sourdough"] { background: var(--tag-sourdough-ink); }
+.tag-dot[data-tag="active-starter"] { background: var(--tag-active-starter-ink); }
+.tag-dot[data-tag="discard"] { background: var(--tag-discard-ink); }
 .tag-dot[data-tag="high-protein"] { background: var(--tag-high-protein-ink); }
 .badges { display: flex; flex-wrap: wrap; gap: 6px; }
 .card-tags { margin-top: 10px; }
@@ -304,6 +319,8 @@ dialog::backdrop { background: rgba(30, 20, 12, .5); }
   .toc-tags { align-self: center; }
   .toc-tags .badge { font-size: 0; padding: 0; width: 9px; height: 9px; }
   .toc-tags .badge[data-tag="sourdough"] { background: var(--tag-sourdough-ink); }
+  .toc-tags .badge[data-tag="active-starter"] { background: var(--tag-active-starter-ink); }
+  .toc-tags .badge[data-tag="discard"] { background: var(--tag-discard-ink); }
   .toc-tags .badge[data-tag="high-protein"] { background: var(--tag-high-protein-ink); }
 }
 .toc-leader { flex: 1; min-width: 12px; border-bottom: 1px dotted var(--line); transform: translateY(-4px); }

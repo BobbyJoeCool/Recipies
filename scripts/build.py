@@ -87,6 +87,8 @@ def validate(path, r):
                 errs.append(f'unknown tag(s) {", ".join(bad)}; use one of: {", ".join(TAGS)} (add new ones in scripts/recipe_config.py)')
             if len(set(t)) != len(t):
                 errs.append('"tags" lists the same tag twice')
+            elif {"active-starter", "discard"} & set(t) and "sourdough" not in t:
+                errs.append('"active-starter" and "discard" only go on sourdough recipes; add "sourdough" too')
     if "REPLACE" in json.dumps(r):
         errs.append('still contains "REPLACE" placeholder text from the template')
     return errs
@@ -207,6 +209,7 @@ def main():
         shutil.rmtree(out, ignore_errors=True)
         (out / "data").mkdir(parents=True)
         for f in STATIC_FILES:
+            (out / f).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / f, out / f)
         (out / "data" / "recipes.json").write_text(bundle, encoding="utf-8")
         (out / "data" / "categories.json").write_text(categories, encoding="utf-8")
