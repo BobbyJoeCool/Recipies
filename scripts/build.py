@@ -209,6 +209,7 @@ def main():
         shutil.rmtree(out, ignore_errors=True)
         (out / "data").mkdir(parents=True)
         for f in STATIC_FILES:
+            (out / f).parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(ROOT / f, out / f)
         (out / "data" / "recipes.json").write_text(bundle, encoding="utf-8")
         (out / "data" / "categories.json").write_text(categories, encoding="utf-8")

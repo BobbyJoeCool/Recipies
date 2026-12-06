@@ -63,6 +63,7 @@ code { font-size: .9em; background: var(--badge); padding: .1em .35em; border-ra
 
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 16px; }
 .visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
 
 /* ---------- Header ---------- */
 .site-header { padding: 48px 0 28px; text-align: center; }

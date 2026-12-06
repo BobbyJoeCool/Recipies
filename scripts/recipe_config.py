@@ -35,4 +35,5 @@ TAGS = {
 STATIC_FILES = [
     "index.html", "add.html", "styles.css",
     "config.js", "render.js", "app.js", "add.js", ".nojekyll",
+    "icons/favicon.svg", "icons/favicon-32.png", "icons/apple-touch-icon.png",
 ]

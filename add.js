@@ -4,6 +4,17 @@
   const CFG = window.SITE_CONFIG || {};
   const { esc, fullHTML, loadCategories } = window.RecipeRender;
   const DRAFT_KEY = 'recipe-draft-v1';
+  const PASSCODE_KEY = 'recipe-passcode-v1';
+  // Every subject starts with this, so a mail rule can file submissions.
+  // Keep in step with SUBJECT_PREFIX in worker/src/index.js.
+  const SUBJECT_PREFIX = '[Family Recipe Book]';
+  const DIRECT = Boolean(CFG.submitEndpoint);
+  const MAX_FILE = 15 * 1024 * 1024;
+  // Same names the Worker gives the attachment.
+  const FILE_EXT = {
+    'application/pdf': 'pdf', 'image/jpeg': 'jpg', 'image/png': 'png',
+    'image/heic': 'heic', 'image/heif': 'heif', 'image/webp': 'webp',
+  };
 
   const form = document.getElementById('add-form');
   const partsEl = document.getElementById('parts');
@@ -93,9 +104,12 @@
     };
   }
 
+  const chosenFile = () => form.elements.file?.files?.[0] || null;
+
   function buildInboxItem() {
     const title = val('title');
     const id = slugify(title);
+    const ext = (DIRECT && FILE_EXT[chosenFile()?.type]) || 'pdf';
     return {
       id,
       title,
@@ -103,7 +117,7 @@
       submittedBy: val('submittedBy'),
       submitted: today(),
       link: mode === 'link' ? val('link') : null,
-      file: mode === 'file' ? `${id}.pdf` : null,
+      file: mode === 'file' ? `${id}.${ext}` : null,
       notes: lines(mode === 'link' ? val('linkNotes') : val('fileNotes')),
     };
   }
@@ -112,6 +126,7 @@
     const errs = [];
     if (!val('title')) errs.push('Give the recipe a name.');
     if (!val('submittedBy')) errs.push('Add your name so Bob knows who sent it.');
+    if (DIRECT && !val('passcode')) errs.push('Type the family passcode (ask Bob if you don\'t know it).');
     if (mode === 'recipe') {
       const r = buildRecipe();
       if (!r.category) errs.push('Pick a category.');
@@ -129,6 +144,11 @@
         const u = new URL(val('link'));
         if (!/^https?:$/.test(u.protocol)) throw new Error();
       } catch { errs.push('Paste the full link, starting with https://'); }
+    } else if (mode === 'file' && DIRECT) {
+      const f = chosenFile();
+      if (!f) errs.push('Choose the PDF or photo to send.');
+      else if (!FILE_EXT[f.type]) errs.push('Send a PDF or a photo (JPG, PNG, HEIC or WebP).');
+      else if (f.size > MAX_FILE) errs.push('That file is over 15 MB. Try a smaller photo.');
     }
     return errs;
   }
@@ -158,7 +178,10 @@
       const r = buildRecipe();
       const fileJson = JSON.stringify({ $schema: '../recipe.schema.json', ...r }, null, 2);
       return {
-        subject: `Recipe: ${r.title} (from ${who})`,
+        kind: 'recipe',
+        id: r.id,
+        title: r.title,
+        subject: `${SUBJECT_PREFIX} Recipe: ${r.title} (from ${who})`,
         body: [
           `${who} sent a recipe for the Family Recipe Book.`, '',
           recipeText(r),
@@ -172,19 +195,26 @@
     const item = buildInboxItem();
     const itemJson = JSON.stringify(item, null, 2);
     const isFile = mode === 'file';
+    const saveLine = !isFile
+      ? `----- For Bob: save everything below as inbox/${item.id}.json -----`
+      : DIRECT
+        ? `----- For Bob: save both attachments (${item.file} and ${item.id}.json) into inbox/ -----`
+        : `----- For Bob: save the attachment as inbox/${item.id}.pdf (or .jpg/.png, and change "file" to match), and everything below as inbox/${item.id}.json -----`;
     return {
-      subject: `${isFile ? 'Recipe file' : 'Recipe link'}: ${item.title} (from ${who})`,
+      kind: mode,
+      id: item.id,
+      title: item.title,
+      subject: `${SUBJECT_PREFIX} ${isFile ? 'File' : 'Link'}: ${item.title} (from ${who})`,
       body: [
         `${who} sent a recipe ${isFile ? 'file' : 'link'} to type up later.`, '',
         `Recipe: ${item.title}`,
         isFile ? '(The PDF or photo is attached to this email.)' : `Link: ${item.link}`,
         ...(item.notes.length ? ['', 'Notes:', ...item.notes.map((n) => `  - ${n}`)] : []),
         '',
-        isFile
-          ? `----- For Bob: save the attachment as inbox/${item.id}.pdf (or .jpg/.png, and change "file" to match), and everything below as inbox/${item.id}.json -----`
-          : `----- For Bob: save everything below as inbox/${item.id}.json -----`,
+        saveLine,
         itemJson,
       ].join('\n'),
+      fileJson: itemJson,
     };
   }
 
@@ -195,7 +225,7 @@
     form.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', t.dataset.mode === mode));
     document.querySelectorAll('[data-show]').forEach((el) => { el.hidden = el.dataset.show !== mode; });
     form.elements.link.required = mode === 'link';
-    document.getElementById('send').textContent = 'Email it to Bob';
+    document.getElementById('send').textContent = DIRECT ? 'Send it to Bob' : 'Email it to Bob';
     clearMessages();
     update();
   }
@@ -280,11 +310,60 @@
     }
   }
 
+  let sending = false;
+
+  async function sendDirect() {
+    const sendBtn = document.getElementById('send');
+    const msg = composeEmail();
+    const fd = new FormData();
+    fd.append('passcode', val('passcode'));
+    fd.append('website', form.elements.website.value);
+    fd.append('kind', msg.kind);
+    fd.append('id', msg.id);
+    fd.append('title', msg.title);
+    fd.append('submittedBy', val('submittedBy'));
+    fd.append('body', msg.body);
+    fd.append('json', msg.fileJson);
+    if (msg.kind === 'file') fd.append('file', chosenFile());
+
+    sending = true;
+    sendBtn.disabled = true;
+    sendBtn.textContent = 'Sending…';
+    statusEl.textContent = '';
+    try {
+      const res = await fetch(CFG.submitEndpoint, { method: 'POST', body: fd });
+      const data = await res.json().catch(() => ({}));
+      if (!res.ok) {
+        if (res.status === 401) { try { localStorage.removeItem(PASSCODE_KEY); } catch { /* ignore */ } }
+        return showErrors([data.error || `Something went wrong (error ${res.status}). Try again, or use Copy and send it to Bob another way.`]);
+      }
+      try { localStorage.setItem(PASSCODE_KEY, val('passcode')); } catch { /* ignore */ }
+      clearDraft();
+      const passcode = val('passcode');
+      const name = val('submittedBy');
+      form.reset();
+      form.elements.passcode.value = passcode;
+      form.elements.submittedBy.value = name;
+      partsEl.innerHTML = '';
+      addPart();
+      setMode('recipe');
+      statusEl.innerHTML = '<strong>Sent!</strong> Thanks. Bob will add it to the book. You can send another one.';
+    } catch {
+      showErrors(['Couldn\'t reach the recipe inbox. Check your connection and try again, or use Copy and send it to Bob another way.']);
+    } finally {
+      sending = false;
+      sendBtn.disabled = false;
+      sendBtn.textContent = 'Send it to Bob';
+    }
+  }
+
   form.addEventListener('submit', (e) => {
     e.preventDefault();
+    if (sending) return;
     clearMessages();
     const errs = validate();
     if (errs.length) return showErrors(errs);
+    if (DIRECT) return sendDirect();
     if (!CFG.submitEmail) {
       return showErrors(['This page isn\'t set up to send email yet. Use Copy and send it to Bob another way.']);
     }
@@ -324,7 +403,9 @@
   document.getElementById('clear').addEventListener('click', () => {
     if (!confirm('Clear the form and start a new one?')) return;
     clearDraft();
+    const passcode = val('passcode');
     form.reset();
+    form.elements.passcode.value = passcode;
     partsEl.innerHTML = '';
     addPart();
     setMode('recipe');
@@ -378,6 +459,12 @@
     const cats = await loadCategories(recipes);
     form.elements.category.innerHTML = '<option value="">Choose one…</option>' +
       cats.map((c) => `<option>${esc(c)}</option>`).join('');
+
+    document.querySelectorAll('[data-direct]').forEach((el) => { el.hidden = !DIRECT; });
+    document.querySelectorAll('[data-mailto]').forEach((el) => { el.hidden = DIRECT; });
+    if (DIRECT) {
+      try { form.elements.passcode.value = localStorage.getItem(PASSCODE_KEY) || ''; } catch { /* ignore */ }
+    }
 
     if (!loadDraft()) { addPart(); setMode('recipe'); }
 
