@@ -1,0 +1,41 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "date-pinwheel-cookies",
+  "title": "Date Pinwheel Cookies",
+  "category": "Desserts",
+  "contributor": "Grandma Schwerin",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Cookie",
+      "ingredients": [
+        "1 cup sugar",
+        "1 cup brown sugar",
+        "1 cup shortening",
+        "3 eggs",
+        "4 cups flour",
+        "1 tsp baking soda",
+        "1 tsp vanilla",
+        "1/2 tsp salt"
+      ],
+      "directions": [
+        "Cream shortening, sugars, and eggs. Add baking soda, salt, and flour and mix.",
+        "Roll the dough about 1/2 inch thick."
+      ]
+    },
+    {
+      "name": "Date Filling",
+      "ingredients": [
+        "1 lb pitted dates",
+        "1/2 cup boiling water",
+        "1/2 cup sugar"
+      ],
+      "directions": [
+        "Pour boiling water over the dates and add sugar. Cook until thick. (If too thick, add more water.) Cool before spreading.",
+        "Spread the filling on the dough and roll up like a jelly roll.",
+        "Chill until firm, then slice. Bake at 350°F for 7-9 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

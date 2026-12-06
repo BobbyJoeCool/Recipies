@@ -1,0 +1,46 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "hibachi-noodles",
+  "title": "Hibachi Noodles",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": "Hibachi Cooking Oil",
+      "ingredients": [
+        "1 Tbsp sesame seed oil",
+        "2 1/2 Tbsp olive oil (extra virgin)",
+        "1/4 cup rice cooking wine",
+        "2 Tbsp soy sauce"
+      ],
+      "directions": [
+        "Combine in a jar or squeeze bottle you can seal and shake. Shake before using for hibachi-style rice, vegetables, chicken, steak or seafood."
+      ]
+    },
+    {
+      "name": "Hibachi Noodles",
+      "ingredients": [
+        "1 lb yakisoba, lo mein or angel hair pasta, cooked al dente",
+        "1 Tbsp sesame seed oil",
+        "Fresh ground black pepper",
+        "3 Tbsp unsalted butter",
+        "1 1/2 Tbsp garlic, minced",
+        "1 Tbsp ginger, minced",
+        "1 Tbsp teriyaki sauce",
+        "1 Tbsp mirin (or 2 Tbsp sugar)",
+        "Sesame seeds (optional, garnish)"
+      ],
+      "directions": [
+        "Cook, drain and rinse the noodles. Drizzle with sesame oil, season lightly with pepper, toss and set aside.",
+        "In a wok or large frying pan over medium heat, add 1/4 cup of the hibachi cooking oil, the butter, garlic and ginger.",
+        "Saute until the butter melts and the garlic is tender, 2-3 minutes. Add the noodles, teriyaki and mirin and fry, turning occasionally, about 2 minutes until heated through.",
+        "Add more hibachi oil as needed and sprinkle with sesame seeds to serve."
+      ]
+    }
+  ],
+  "notes": [
+    "Great on a Blackstone griddle after cooking the meat. Makes 8 servings.",
+    "Source: Angela, bakeitwithlove.com"
+  ]
+}

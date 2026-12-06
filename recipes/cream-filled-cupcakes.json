@@ -1,0 +1,47 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "cream-filled-cupcakes",
+  "title": "Cream-Filled Cupcakes",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Cupcakes",
+      "ingredients": [
+        "2 1/2 cups flour",
+        "2 cups sugar",
+        "1/4 tsp salt",
+        "1 cup oil",
+        "1 tsp vanilla",
+        "1 cup hot water",
+        "1 tsp baking powder",
+        "1/3 cup cocoa",
+        "2 eggs",
+        "1 cup buttermilk or milk",
+        "2 tsp baking soda"
+      ],
+      "directions": [
+        "Mix all the ingredients together.",
+        "Bake in muffin tins at 350°F for 20 minutes. Cool."
+      ]
+    },
+    {
+      "name": "Filling",
+      "ingredients": [
+        "1/2 cup sugar",
+        "2/3 cup butter",
+        "1 tbsp water",
+        "1/2 to 2/3 cup powdered sugar",
+        "1/3 cup evaporated milk",
+        "1/4 tsp salt",
+        "1 tsp vanilla"
+      ],
+      "directions": [
+        "Combine ingredients and beat well.",
+        "Insert filling into the cooled cupcakes."
+      ]
+    }
+  ],
+  "notes": []
+}

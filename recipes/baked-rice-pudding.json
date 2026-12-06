@@ -1,0 +1,28 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "baked-rice-pudding",
+  "title": "Baked Rice Pudding",
+  "category": "Desserts",
+  "contributor": "Grandma Evelyn Kahl",
+  "preheatF": 325,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1/2 cup raw rice",
+        "1/2 cup sugar",
+        "1/2 tsp salt",
+        "Cinnamon",
+        "1 qt milk",
+        "1/2 cup raisins",
+        "1/2 tsp vanilla"
+      ],
+      "directions": [
+        "Mix everything except the cinnamon in a buttered 2-qt pan.",
+        "Sprinkle cinnamon on top.",
+        "Bake at 325°F for 1 1/2 hours."
+      ]
+    }
+  ],
+  "notes": []
+}

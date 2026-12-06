@@ -1,0 +1,47 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "strawberry-jello-bars",
+  "title": "Strawberry Jello Bars",
+  "category": "Desserts",
+  "contributor": "Brenda Bradley",
+  "preheatF": 325,
+  "components": [
+    {
+      "name": "Crust",
+      "ingredients": [
+        "2 cups crushed pretzels",
+        "1/2 cup sugar",
+        "1/2 cup butter"
+      ],
+      "directions": [
+        "Heat oven to 325°F. Grease a 9x13 pan.",
+        "Combine pretzels, sugar, and butter. Pack into the pan and bake 6 minutes. Cool."
+      ]
+    },
+    {
+      "name": "Filling",
+      "ingredients": [
+        "1/2 cup sugar",
+        "1 (8 oz) cream cheese",
+        "1 (8 oz) Cool Whip"
+      ],
+      "directions": [
+        "Cream the sugar and cream cheese. Add Cool Whip.",
+        "Spread over the pretzel layer."
+      ]
+    },
+    {
+      "name": "Topping",
+      "ingredients": [
+        "2 cups boiling water",
+        "2 (6 oz) pkg strawberry jello",
+        "2 (10 oz) pkg frozen strawberries"
+      ],
+      "directions": [
+        "Dissolve jello in the boiling water. Add frozen fruit.",
+        "Let set slightly, then spread over the cheese layer and refrigerate."
+      ]
+    }
+  ],
+  "notes": []
+}

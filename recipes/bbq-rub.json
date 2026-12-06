@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "bbq-rub",
+  "title": "BBQ Rub",
+  "category": "Miscellaneous",
+  "contributor": "Robert Breutzmann",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup brown sugar",
+        "1/4 cup chili powder",
+        "1 Tbsp Italian seasoning",
+        "1 Tbsp garlic powder",
+        "1 Tbsp onion powder",
+        "1 Tbsp Lawry's seasoned salt",
+        "1/2 Tbsp baking powder",
+        "1/2 Tbsp pepper",
+        "Dash of cayenne"
+      ],
+      "directions": [
+        "Mix everything together."
+      ]
+    }
+  ],
+  "notes": [
+    "Measure with your heart! But the mix should be a little more than 1/2 brown sugar."
+  ]
+}

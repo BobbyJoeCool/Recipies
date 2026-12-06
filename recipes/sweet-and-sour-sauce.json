@@ -1,0 +1,24 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sweet-and-sour-sauce",
+  "title": "Sweet and Sour Sauce",
+  "category": "Miscellaneous",
+  "contributor": "Brittney Bradley",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2/3 cup sugar",
+        "3/4 cup water",
+        "1 tbsp white vinegar",
+        "1 tbsp ketchup",
+        "1 dash soy sauce"
+      ],
+      "directions": [
+        "Mix all together and boil."
+      ]
+    }
+  ],
+  "notes": []
+}

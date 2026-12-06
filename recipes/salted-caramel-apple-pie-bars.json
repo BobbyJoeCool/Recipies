@@ -1,0 +1,55 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "salted-caramel-apple-pie-bars",
+  "title": "Salted Caramel Apple Pie Bars",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 300,
+  "components": [
+    {
+      "name": "Shortbread Crust",
+      "ingredients": [
+        "1/2 cup (113 g) unsalted butter, melted",
+        "1/4 cup (50 g) granulated sugar",
+        "1 tsp pure vanilla extract",
+        "1/4 tsp salt",
+        "1 cup (125 g) all-purpose flour"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Apple Filling",
+      "ingredients": [
+        "2 large apples, peeled and thinly sliced (1/4 inch)",
+        "2 Tbsp all-purpose flour",
+        "2 Tbsp granulated sugar",
+        "1 tsp ground cinnamon",
+        "1/8 tsp ground nutmeg"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Streusel",
+      "ingredients": [
+        "1/2 cup (43 g) old-fashioned oats",
+        "1/3 cup (70 g) packed brown sugar",
+        "1/4 tsp ground cinnamon",
+        "1/4 cup (31 g) all-purpose flour",
+        "1/4 cup (56 g) unsalted butter, cold and cubed",
+        "Salted caramel sauce, homemade or store-bought"
+      ],
+      "directions": [
+        "Preheat the oven to 300°F. Line an 8-inch square pan with parchment, leaving overhang on all sides.",
+        "Crust: stir the melted butter, sugar, vanilla and salt, then the flour. Press into the pan and bake 15 minutes.",
+        "Filling: toss the apples with the flour, sugar, cinnamon and nutmeg.",
+        "Streusel: whisk the oats, brown sugar, cinnamon and flour. Cut in the cold butter until crumbly.",
+        "Raise the oven to 350°F. Layer the apples tightly on the warm crust, sprinkle with streusel, and bake 30-35 minutes until golden.",
+        "Cool 20 minutes, then chill at least 2 hours. Lift out and cut into 12-16 bars. Drizzle with salted caramel. Good warm, room temperature or cold."
+      ]
+    }
+  ],
+  "notes": [
+    "Keeps 3 days in the fridge, or freeze up to 3 months and thaw overnight in the fridge.",
+    "Source: Sally, sallysbakingaddiction.com"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "oreo-balls",
+  "title": "Oreo Balls",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "38 Oreo cookies",
+        "8 oz cream cheese, room temperature",
+        "1 cup chocolate melting wafers or candy coating",
+        "1 cup white chocolate melting wafers or candy coating",
+        "For decorating (optional): melted chocolate, Oreo crumbs, sprinkles, crushed peppermint or chopped nuts"
+      ],
+      "directions": [
+        "Pulse the Oreos in a food processor into fine crumbs.",
+        "Beat the cream cheese until smooth, about 1 minute. Add the crumbs and mix well.",
+        "Roll into small balls on a parchment-lined tray. Freeze 15 minutes.",
+        "Melt the chocolate and white chocolate wafers in separate bowls according to the package.",
+        "Dip the balls to coat completely (a fork helps shake off the extra), half in each chocolate. Return to the tray and decorate.",
+        "Chill at least an hour. Keeps in the fridge up to 3 weeks or the freezer up to 2 months."
+      ]
+    }
+  ],
+  "notes": [
+    "Source: Two Peas and Their Pod"
+  ]
+}

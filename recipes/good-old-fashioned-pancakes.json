@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "good-old-fashioned-pancakes",
+  "title": "Good Old-Fashioned Pancakes",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 1/2 cups all-purpose flour",
+        "3 1/2 tsp baking powder",
+        "1 Tbsp white sugar",
+        "1/4 tsp salt, or more to taste",
+        "1 1/4 cups milk",
+        "3 Tbsp butter, melted",
+        "1 egg"
+      ],
+      "directions": [
+        "Sift the flour, baking powder, sugar and salt into a large bowl. Make a well in the center and add the milk, melted butter and egg. Mix until smooth.",
+        "Heat a lightly oiled griddle over medium-high heat. Pour about 1/4 cup batter per pancake. Cook until bubbles form and the edges are dry, 2-3 minutes. Flip and brown the other side."
+      ]
+    }
+  ],
+  "notes": [
+    "Handwritten in the margin: very thin.",
+    "Source: dakota kelly, allrecipes.com"
+  ]
+}

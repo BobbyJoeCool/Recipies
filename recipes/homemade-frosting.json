@@ -1,0 +1,23 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "homemade-frosting",
+  "title": "Homemade Frosting",
+  "category": "Desserts",
+  "contributor": "Melissa and Nate Hunemuller",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 lbs powdered sugar",
+        "1/2 cup water",
+        "3/4 cup Crisco",
+        "2-4 capfuls almond flavoring"
+      ],
+      "directions": [
+        "Mix all together."
+      ]
+    }
+  ],
+  "notes": []
+}

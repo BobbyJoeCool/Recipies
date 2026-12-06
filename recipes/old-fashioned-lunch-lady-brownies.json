@@ -1,0 +1,48 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "old-fashioned-lunch-lady-brownies",
+  "title": "Old Fashioned Lunch Lady Brownies",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Brownies",
+      "ingredients": [
+        "1 cup unsalted butter, melted",
+        "3/4 cup unsweetened cocoa powder",
+        "2 cups granulated sugar",
+        "4 eggs",
+        "1/2 tsp salt",
+        "1 tsp vanilla extract",
+        "1 1/2 cups all-purpose flour"
+      ],
+      "directions": [
+        "Preheat the oven to 350°F.",
+        "Whisk the melted butter and cocoa.",
+        "Stir in the sugar, salt and vanilla.",
+        "Mix in the eggs one at a time.",
+        "Stir in the flour and spread in a greased 13x9 pan.",
+        "Bake on the center rack about 20 minutes, until a toothpick comes out mostly clean with fudgy crumbs. Cool 10-15 minutes before icing."
+      ]
+    },
+    {
+      "name": "Icing",
+      "ingredients": [
+        "4 Tbsp unsalted butter",
+        "1/4 cup milk",
+        "1/4 cup unsweetened cocoa powder",
+        "3 cups powdered sugar"
+      ],
+      "directions": [
+        "Whisk the butter, milk and cocoa in a medium saucepan over medium-low heat until melted and smooth.",
+        "Whisk in the powdered sugar and bring to a boil, stirring often. Boil 2 minutes, then pour evenly over the brownies. Let set before serving.",
+        "Store covered at room temperature."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 24.",
+    "Source: Stephanie Brubaker, backforseconds.com"
+  ]
+}

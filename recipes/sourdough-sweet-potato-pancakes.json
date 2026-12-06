@@ -1,0 +1,44 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sourdough-sweet-potato-pancakes",
+  "title": "Sourdough Sweet Potato Pancakes",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": "Sweet Potato Puree",
+      "ingredients": [
+        "1 cup mashed sweet potato"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Dry Ingredients",
+      "ingredients": [
+        "2 tsp baking powder",
+        "2.5 cups flour",
+        "1/2 tsp salt"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Wet Ingredients",
+      "ingredients": [
+        "2 Tbsp apple cider vinegar",
+        "1/4 cup melted butter",
+        "2 Tbsp brown sugar",
+        "1.5 cups milk",
+        "2 large eggs",
+        "1/2 cup sourdough discard"
+      ],
+      "directions": [
+        "Mix it up the night before."
+      ]
+    }
+  ],
+  "notes": [],
+  "tags": [
+    "sourdough"
+  ]
+}

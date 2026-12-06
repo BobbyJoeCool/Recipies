@@ -1,0 +1,31 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "raw-apple-cake",
+  "title": "Raw Apple Cake",
+  "category": "Desserts",
+  "contributor": "Brenda Bradley",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup brown sugar",
+        "1/2 cup margarine",
+        "1 cup milk",
+        "1/2 tsp salt",
+        "2 cups raw chopped apples",
+        "1 cup white sugar",
+        "2 eggs",
+        "1 tsp baking soda",
+        "1 tsp cinnamon",
+        "2 1/2 cups flour"
+      ],
+      "directions": [
+        "Cream sugars and margarine. Add eggs and mix well.",
+        "Add remaining ingredients and pour into a 9x13 pan.",
+        "Bake at 350°F for 45 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

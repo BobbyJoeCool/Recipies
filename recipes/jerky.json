@@ -1,0 +1,23 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "jerky",
+  "title": "Jerky",
+  "category": "Miscellaneous",
+  "contributor": "Russ Bradley",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "Rump roast, sliced 1/4 inch thick",
+        "Hi Mountain Jerky Seasoning (at Fareway by the meat department)"
+      ],
+      "directions": [
+        "Season according to the pounds of meat.",
+        "Let cure 24 hours.",
+        "Dehydrate for 6 hours."
+      ]
+    }
+  ],
+  "notes": []
+}

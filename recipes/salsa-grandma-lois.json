@@ -1,0 +1,31 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "salsa-grandma-lois",
+  "title": "Salsa",
+  "category": "Canning",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "10-12 tomatoes, diced",
+        "4-6 green peppers, diced",
+        "3-4 jalapenos, diced",
+        "3-4 onions, diced",
+        "1/2 tsp cumin",
+        "1/2 tsp chili powder",
+        "1/2 tsp salt",
+        "1/4 cup vinegar",
+        "1/2 tsp black pepper",
+        "1/4 cup sugar mixed with 1/2 cup flour"
+      ],
+      "directions": [
+        "Put everything together in a 5-quart pan and bring to a boil.",
+        "Put the salsa in jars.",
+        "Put the jars in a water bath and let it come to a boil."
+      ]
+    }
+  ],
+  "notes": []
+}

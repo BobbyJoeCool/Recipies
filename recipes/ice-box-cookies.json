@@ -1,0 +1,33 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "ice-box-cookies",
+  "title": "Ice Box Cookies",
+  "category": "Desserts",
+  "contributor": "Grandma Schwerin",
+  "preheatF": 375,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "4 1/2 cups flour",
+        "1/4 tsp cloves",
+        "1 tsp salt",
+        "2 tsp baking soda",
+        "1 tsp cinnamon",
+        "1/4 tsp nutmeg",
+        "1 cup sugar",
+        "1 cup brown sugar",
+        "1 1/2 cups melted butter",
+        "3 eggs, well beaten",
+        "1 cup chopped nuts"
+      ],
+      "directions": [
+        "Mix sugars and butter. Add the beaten eggs.",
+        "Add flour, salt, baking soda, and spices. Add the chopped nuts.",
+        "Shape into rolls, wrap in wax paper, and refrigerate overnight.",
+        "Slice and place on a cookie sheet. Bake at 375°F for 10 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

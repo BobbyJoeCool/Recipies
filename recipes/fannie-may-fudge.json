@@ -1,0 +1,31 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "fannie-may-fudge",
+  "title": "Fannie May Fudge",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "4 cups sugar",
+        "1 tsp vanilla",
+        "1 cup milk",
+        "1 cup real butter",
+        "25 large marshmallows, cut up",
+        "12 oz semi-sweet chocolate chips",
+        "12 oz milk chocolate chips",
+        "2 oz unsweetened chocolate bar",
+        "1 cup nuts"
+      ],
+      "directions": [
+        "Boil sugar, vanilla, milk, and butter for about 2 minutes.",
+        "Add marshmallows. Turn off the heat.",
+        "Add both chocolate chips, the unsweetened chocolate, and nuts. Stir until smooth.",
+        "Pour into a buttered pan."
+      ]
+    }
+  ],
+  "notes": []
+}

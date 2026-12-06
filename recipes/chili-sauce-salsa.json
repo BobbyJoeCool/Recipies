@@ -1,0 +1,35 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "chili-sauce-salsa",
+  "title": "Chili Sauce (Salsa)",
+  "category": "Canning",
+  "contributor": "Grandma Evelyn Kahl",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "3 qt tomatoes, peeled and chopped",
+        "3 cups celery, chopped",
+        "2 cups onion, chopped",
+        "1 cup green pepper, chopped",
+        "1/4 cup salt",
+        "2 cups sugar",
+        "1/4 cup brown sugar",
+        "1 1/2 tsp pepper",
+        "1 1/2 tsp mixed pickling spices",
+        "1 cup white vinegar"
+      ],
+      "directions": [
+        "Combine tomatoes, celery, onion, green pepper, and salt. Let set overnight.",
+        "Drain, but do not press.",
+        "In a large pot, combine the tomato mixture with the vinegar, sugars, pepper, and pickling spices.",
+        "Bring to a boil, reduce heat, and simmer 15 minutes.",
+        "Ladle into hot jars and seal."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 5 1/2 pints."
+  ]
+}

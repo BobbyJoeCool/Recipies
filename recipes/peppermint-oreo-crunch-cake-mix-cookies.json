@@ -1,0 +1,33 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "peppermint-oreo-crunch-cake-mix-cookies",
+  "title": "Peppermint Oreo Crunch Cake Mix Cookies",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 box white cake mix",
+        "1 egg",
+        "4 oz cream cheese",
+        "1/2 cup vegetable oil",
+        "1 tsp peppermint extract",
+        "1/4 cup crushed peppermint candies",
+        "1 sleeve Oreos, crushed (about 1 1/2 cups)"
+      ],
+      "directions": [
+        "Preheat the oven to 350°F.",
+        "Mix everything except the Oreos until combined.",
+        "Mix in the crushed Oreos just until combined.",
+        "Roll about 1 Tbsp of dough into a ball, press into a disk, and set on a parchment-lined sheet.",
+        "Bake 8-10 minutes (9 was perfect). They'll be very soft coming out but set quickly."
+      ]
+    }
+  ],
+  "notes": [
+    "Leave them as balls instead of disks for mounded cookies; they hold their shape while baking. Makes about 35 cookies.",
+    "Source: Annie Chesson, thegarlicdiaries.com"
+  ]
+}

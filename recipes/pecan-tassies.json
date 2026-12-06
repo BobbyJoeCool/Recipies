@@ -1,0 +1,40 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "pecan-tassies",
+  "title": "Pecan Tassies",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": 325,
+  "components": [
+    {
+      "name": "Pastry",
+      "ingredients": [
+        "6 oz cream cheese",
+        "2 sticks margarine",
+        "2 cups flour"
+      ],
+      "directions": [
+        "Mix into a dough and form into balls. Wrap and chill 1 hour.",
+        "Roll into 24 walnut-sized balls and press into tiny shallow gem pans, or roll out, cut into small circles, and fit into the pans."
+      ]
+    },
+    {
+      "name": "Filling",
+      "ingredients": [
+        "2 eggs",
+        "1 1/2 cups brown sugar",
+        "1 tbsp melted butter",
+        "1/2 tsp vanilla",
+        "Chopped pecans",
+        "1/2 cup raisins (optional)"
+      ],
+      "directions": [
+        "Mix the filling ingredients together and pour into the crusts.",
+        "Bake 45 minutes at 325°F."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 24 tassies."
+  ]
+}

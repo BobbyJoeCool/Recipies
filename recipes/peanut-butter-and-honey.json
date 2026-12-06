@@ -1,0 +1,22 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "peanut-butter-and-honey",
+  "title": "Peanut Butter and Honey",
+  "category": "Miscellaneous",
+  "contributor": "Grandma Evelyn Kahl",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup honey",
+        "1 cup creamy peanut butter",
+        "1 cup soft stick margarine"
+      ],
+      "directions": [
+        "Mix all together on the stove over low heat."
+      ]
+    }
+  ],
+  "notes": []
+}

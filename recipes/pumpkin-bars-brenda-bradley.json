@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "pumpkin-bars-brenda-bradley",
+  "title": "Pumpkin Bars",
+  "category": "Desserts",
+  "contributor": "Brenda Bradley",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cups sugar",
+        "1 cup oil",
+        "4 eggs",
+        "2 cups pumpkin (1 can)",
+        "1/2 tsp salt",
+        "2 cups flour",
+        "1 tsp baking powder",
+        "1 tsp baking soda",
+        "1 tsp cinnamon"
+      ],
+      "directions": [
+        "Combine all ingredients.",
+        "Bake in an ungreased 11x17 inch pan at 350°F for 20 to 30 minutes.",
+        "Cool and frost with cream cheese frosting."
+      ]
+    }
+  ],
+  "notes": []
+}

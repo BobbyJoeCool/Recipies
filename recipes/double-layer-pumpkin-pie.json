@@ -1,0 +1,33 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "double-layer-pumpkin-pie",
+  "title": "Double Layer Pumpkin Pie",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "4 oz cream cheese",
+        "1 cup milk",
+        "1 tbsp milk",
+        "1 tbsp sugar",
+        "1 tub Cool Whip",
+        "1 graham cracker crust",
+        "1 can pumpkin",
+        "2 pkg vanilla instant pudding and pie filling",
+        "1 tsp ground cinnamon",
+        "1/2 tsp ground ginger",
+        "1/4 tsp ground cloves"
+      ],
+      "directions": [
+        "Mix cream cheese, 1 tbsp milk, and sugar. Add half of the Cool Whip and mix.",
+        "Pour into the graham cracker crust.",
+        "Mix pumpkin, 1 cup milk, pudding, and spices. Pour over the cream cheese layer.",
+        "Refrigerate."
+      ]
+    }
+  ],
+  "notes": []
+}

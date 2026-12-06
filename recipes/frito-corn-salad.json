@@ -1,0 +1,31 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "frito-corn-salad",
+  "title": "Frito Corn Salad",
+  "category": "Soups, Salads & Veggies",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cans yellow kernel corn, drained",
+        "1/2 red bell pepper, sliced and chopped",
+        "1/2 green bell pepper, sliced and chopped",
+        "1/2 purple onion, chopped",
+        "1 cup mayonnaise",
+        "1 cup shredded cheddar cheese",
+        "5 oz chili cheese flavor Fritos"
+      ],
+      "directions": [
+        "Mix all the ingredients except the chips.",
+        "Add the chips right before serving, or they'll get soggy."
+      ]
+    }
+  ],
+  "notes": [
+    "Red peppers are expensive, so green can be used for both.",
+    "Makes about 15 servings.",
+    "Source: food.com"
+  ]
+}

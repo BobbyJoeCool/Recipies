@@ -1,0 +1,37 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "slow-cooker-tropical-pork-chops",
+  "title": "Slow Cooker Tropical Pork Chops",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 jars (23 1/2 oz each) mixed tropical fruit, drained and chopped",
+        "3/4 cup thawed limeade concentrate",
+        "1/4 cup sweet chili sauce",
+        "1 garlic clove, minced",
+        "1 tsp minced fresh gingerroot",
+        "4 bone-in pork loin chops (3/4 inch thick, 5 oz each)",
+        "1 green onion, finely chopped",
+        "2 Tbsp minced fresh cilantro",
+        "2 Tbsp minced fresh mint",
+        "2 Tbsp slivered almonds, toasted",
+        "2 Tbsp finely chopped crystallized ginger (optional)",
+        "1/2 tsp grated lime peel"
+      ],
+      "directions": [
+        "In a 3-quart slow cooker, combine the first 5 ingredients. Add the pork, arranging the chops to sit snugly in the fruit mixture.",
+        "Cook covered on low 3-4 hours, until the pork is tender (at least 145°F).",
+        "Mix the remaining ingredients in a small bowl.",
+        "Remove the chops, spoon the fruit over them with a slotted spoon, and sprinkle with the herb mixture."
+      ]
+    }
+  ],
+  "notes": [
+    "To toast nuts, heat them in a dry nonstick skillet over low heat, stirring, until lightly browned. Makes 4 servings.",
+    "Source: Roxanne Chan, Taste of Home"
+  ]
+}

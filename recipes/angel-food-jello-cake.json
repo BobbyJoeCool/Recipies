@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "angel-food-jello-cake",
+  "title": "Angel Food Jello Cake",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 loaf angel food cake, cut into pieces",
+        "2 pkg strawberry jello",
+        "2 cups boiling water",
+        "1 (20 oz) package frozen whole strawberries, thawed",
+        "1 pkg vanilla pudding",
+        "1 (8 oz) Cool Whip",
+        "2 cups milk"
+      ],
+      "directions": [
+        "Arrange cake cubes in a single layer in a 9x13 pan.",
+        "Dissolve jello in the boiling water and stir in the thawed strawberries.",
+        "Pour over the cake and gently press the cake down. Refrigerate until set, about an hour.",
+        "Whisk milk and pudding mix for 2 minutes or until slightly thickened. Spoon over the jello layer.",
+        "Spread Cool Whip on top. Refrigerate until serving."
+      ]
+    }
+  ],
+  "notes": []
+}

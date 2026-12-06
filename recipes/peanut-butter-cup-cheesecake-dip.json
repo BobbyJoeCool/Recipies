@@ -1,0 +1,32 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "peanut-butter-cup-cheesecake-dip",
+  "title": "Peanut Butter Cup Cheesecake Dip",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "8 oz cream cheese, softened",
+        "1 1/4 cups sweetened condensed milk",
+        "3/4 cup peanut butter (creamy preferred)",
+        "1/2 tsp vanilla",
+        "1 cup whipped topping, thawed (like Cool Whip)",
+        "1/2 cup peanut butter cups, roughly chopped, divided",
+        "2 Tbsp chocolate syrup"
+      ],
+      "directions": [
+        "Beat the cream cheese, condensed milk, peanut butter and vanilla on medium 2-3 minutes.",
+        "Fold in the whipped topping until smooth.",
+        "Stir in 1/4 cup chopped peanut butter cups and spoon into a serving bowl.",
+        "Drizzle with chocolate syrup and top with the other 1/4 cup peanut butter cups. Serve right away with cookies, or chill until serving."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 10 servings.",
+    "Source: Kristy Richardson, onmykidsplate.com"
+  ]
+}

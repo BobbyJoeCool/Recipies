@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "celery-pickles",
+  "title": "Celery Pickles",
+  "category": "Canning",
+  "contributor": "Jane Boevers",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "Pickling cucumbers",
+        "3 small onions",
+        "Celery stalks",
+        "1 tbsp mustard seed",
+        "1 qt vinegar",
+        "1 small cup sugar",
+        "1/2 cup salt"
+      ],
+      "directions": [
+        "Put the cucumbers in cold water for 2 hours, then drain.",
+        "Pack in jars with the onions and celery stalks. Put the mustard seed on top.",
+        "Boil the vinegar, sugar, and salt. Pour into the jars and seal."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 2 quarts."
+  ]
+}

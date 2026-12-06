@@ -1,0 +1,29 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "bread-and-butter-pickles",
+  "title": "Bread and Butter Pickles",
+  "category": "Canning",
+  "contributor": "Grandma Schwerin",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "25 medium pickling cucumbers",
+        "Salt",
+        "1 qt vinegar",
+        "4 cups sugar",
+        "1 tbsp turmeric",
+        "1 tbsp celery seed",
+        "10 small onions, cut fine"
+      ],
+      "directions": [
+        "Slice the cucumbers very thin and sprinkle with salt. Let stand 3 to 4 hours, then drain.",
+        "Bring vinegar, sugar, turmeric, celery seed, and onions to a boil.",
+        "Add the pickles and boil 3 to 5 minutes.",
+        "Put in jars and seal."
+      ]
+    }
+  ],
+  "notes": []
+}

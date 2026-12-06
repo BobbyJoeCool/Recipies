@@ -1,0 +1,25 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "peanut-clusters",
+  "title": "Peanut Clusters",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 pkg (12 oz) chocolate chips",
+        "12 oz almond bark",
+        "1 tsp vanilla",
+        "Spanish peanuts"
+      ],
+      "directions": [
+        "Melt almond bark and chips together in a double boiler.",
+        "Take off the heat and add vanilla and peanuts.",
+        "Drop by teaspoonfuls onto wax paper."
+      ]
+    }
+  ],
+  "notes": []
+}

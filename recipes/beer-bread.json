@@ -1,0 +1,32 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "beer-bread",
+  "title": "Beer Bread",
+  "category": "Breads & Rolls",
+  "contributor": null,
+  "preheatF": 375,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "3 cups flour, sifted",
+        "3 tsp baking powder (omit if using self-rising flour)",
+        "1 tsp salt (omit if using self-rising flour)",
+        "1/4 cup sugar",
+        "1 (12 oz) can beer",
+        "1/2 cup melted butter (1/4 cup will do just fine)"
+      ],
+      "directions": [
+        "Preheat the oven to 375°F.",
+        "Mix the dry ingredients and beer.",
+        "Pour into a greased loaf pan.",
+        "Pour the melted butter over the top.",
+        "Bake 1 hour. Remove from the pan and cool at least 15 minutes."
+      ]
+    }
+  ],
+  "notes": [
+    "This makes a hearty bread with a crunchy, buttery crust. For a softer crust, mix the butter into the batter instead of pouring it over the top.",
+    "Source: Gerald Norman, food.com"
+  ]
+}

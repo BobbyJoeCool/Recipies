@@ -1,0 +1,42 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "halloween-harvest-hash-chex-mix",
+  "title": "Halloween Harvest Hash Chex Mix",
+  "category": "Appetizers",
+  "contributor": null,
+  "preheatF": 275,
+  "components": [
+    {
+      "name": "Sauce",
+      "ingredients": [
+        "3/4 cup butter, melted",
+        "3/4 cup brown sugar, packed",
+        "2 Tbsp vanilla extract"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Mix",
+      "ingredients": [
+        "1 box Rice Chex (12 oz)",
+        "1 bag Bugles (7 oz)",
+        "4 cups pretzels",
+        "1 heaping cup candy corn",
+        "1 heaping cup candy corn pumpkins",
+        "1 bag Reese's Pieces (8 oz)"
+      ],
+      "directions": [
+        "Preheat the oven to 275°F.",
+        "Melt the butter in the microwave in a medium bowl or measuring cup. Add the brown sugar and vanilla and whisk until combined and dissolved.",
+        "In a very large bowl, add the Chex, pretzels and Bugles. Pour the sauce over and toss gently until evenly coated.",
+        "Line two large baking sheets with parchment. Divide the mixture between them and spread in even layers.",
+        "Bake 45 minutes, stirring every 15 minutes.",
+        "Let cool, then put in a large bowl with the candy corn, pumpkins and Reese's Pieces and toss to combine. Store in an airtight container."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes about 30 one-cup portions.",
+    "Source: onelittleproject.com"
+  ]
+}

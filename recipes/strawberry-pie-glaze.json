@@ -1,0 +1,27 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "strawberry-pie-glaze",
+  "title": "Strawberry Pie Glaze",
+  "category": "Desserts",
+  "contributor": "Brenda Bradley",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 1/2 cups water",
+        "3/4 cup sugar",
+        "2 tbsp cornstarch",
+        "3 oz strawberry jello"
+      ],
+      "directions": [
+        "In a medium saucepan, mix sugar, cornstarch, and water.",
+        "Bring to a low boil, stirring constantly, and cook until clear.",
+        "Remove from heat, add the jello, and stir well.",
+        "Let cool a little, then pour over berries in a baked pie crust.",
+        "Refrigerate."
+      ]
+    }
+  ],
+  "notes": []
+}

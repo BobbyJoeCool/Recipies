@@ -1,0 +1,29 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "skillet-cookies",
+  "title": "Skillet Cookies",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 tbsp butter",
+        "1 cup sugar",
+        "2 eggs, well beaten",
+        "1 cup cut up dates",
+        "1 tsp vanilla",
+        "2 cups Rice Krispies",
+        "1 cup nuts",
+        "Coconut, for rolling"
+      ],
+      "directions": [
+        "Cook butter, sugar, eggs, and dates over low heat until thick.",
+        "Take off the heat and stir in vanilla, Rice Krispies, and nuts.",
+        "Cool until you can handle the mixture. Butter your hands, roll the mixture into a log, and roll in coconut."
+      ]
+    }
+  ],
+  "notes": []
+}

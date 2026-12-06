@@ -1,0 +1,41 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "christmas-monster-cookies",
+  "title": "Christmas Monster Cookies",
+  "category": "Desserts",
+  "contributor": "Steph",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 sticks (1 cup) salted butter, room temperature",
+        "1 cup dark brown sugar",
+        "1/2 cup granulated sugar",
+        "2 large eggs, plus 1 egg yolk",
+        "1 Tbsp vanilla extract",
+        "2 cups all-purpose flour",
+        "2 tsp baking soda",
+        "2 tsp baking powder",
+        "1/2 tsp kosher salt",
+        "2 cups old fashioned oats",
+        "1 1/4 cups holiday M&M's",
+        "1 cup mini pretzel sticks, crushed",
+        "1 cup semi-sweet chocolate chips or chunks",
+        "1/2 cup white chocolate chips"
+      ],
+      "directions": [
+        "Preheat the oven to 350°F. Line a baking sheet with parchment.",
+        "Beat the butter, brown sugar, granulated sugar and vanilla. Beat in the eggs and yolk one at a time. Add the flour, baking soda, baking powder and salt, then beat in the oats.",
+        "Fold in 1 cup of the M&M's, the pretzels, chocolate chips and white chocolate.",
+        "Roll into 1/4-cup balls and place 3 inches apart.",
+        "Bake 8 minutes, rotate the pan and bake 2 more. Push the remaining M&M's into the tops and bake 2-3 minutes more. Let cool on the pan; they keep cooking a little.",
+        "Best warm. Store airtight up to 4 days."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 20 cookies.",
+    "Adapted from Tieghan Gerard, halfbakedharvest.com."
+  ]
+}

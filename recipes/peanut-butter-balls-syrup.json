@@ -1,0 +1,35 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "peanut-butter-balls-syrup",
+  "title": "Peanut Butter Balls (Syrup)",
+  "category": "Desserts",
+  "contributor": "Brenda Bradley",
+  "preheatF": null,
+  "components": [
+    {
+      "name": "Balls",
+      "ingredients": [
+        "2 cups white syrup",
+        "2 cups peanut butter",
+        "4 cups dry milk",
+        "2 cups powdered sugar"
+      ],
+      "directions": [
+        "Combine syrup and peanut butter. Gradually stir in the dry milk and powdered sugar.",
+        "Form into balls and refrigerate."
+      ]
+    },
+    {
+      "name": "Coating",
+      "ingredients": [
+        "12 oz chocolate chips",
+        "1/2 bar paraffin wax"
+      ],
+      "directions": [
+        "Melt together over low heat on the stove.",
+        "Dip balls in the chocolate."
+      ]
+    }
+  ],
+  "notes": []
+}

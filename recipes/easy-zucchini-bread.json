@@ -1,0 +1,42 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "easy-zucchini-bread",
+  "title": "Easy Zucchini Bread",
+  "category": "Breads & Rolls",
+  "contributor": null,
+  "preheatF": 325,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup white sugar",
+        "1 cup brown sugar",
+        "3 eggs",
+        "1 cup vegetable oil (applesauce can replace half the oil)",
+        "3 tsp vanilla extract",
+        "3 cups all-purpose flour",
+        "1 tsp nutmeg",
+        "3 tsp ground cinnamon",
+        "1 tsp salt",
+        "1 tsp baking powder",
+        "1 tsp baking soda",
+        "2 cups grated zucchini (a little more is fine)",
+        "1 cup chopped walnuts"
+      ],
+      "directions": [
+        "Grease two 8x4 loaf pans or 6 mini loaf pans. Preheat the oven to 325°F.",
+        "In a large bowl, mix the flour, salt, baking powder, baking soda, nutmeg and cinnamon.",
+        "In a separate bowl, beat the eggs, oil, vanilla and both sugars.",
+        "Add the wet ingredients to the dry and stir until combined.",
+        "Grate the zucchini and stir it in with the nuts. Let the batter sit 5-10 minutes.",
+        "Pour into the prepared pans.",
+        "Bake 40-60 minutes, until a tester in the center comes out clean (mini loaves about 35-40 minutes, large loaves about 55).",
+        "Cool in the pan on a rack 20 minutes, then remove and cool completely."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 2 loaves. The bread is done at 200°F on an instant-read thermometer.",
+    "Source: Jessica & Nellie, butterwithasideofbread.com"
+  ]
+}

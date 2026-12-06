@@ -1,0 +1,33 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "amys-grandmas-apple-pie-filling",
+  "title": "Amy's Grandma's Apple Pie Filling",
+  "category": "Canning",
+  "contributor": "Amy's Grandma",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "4 1/2 cups sugar",
+        "1 cup cornstarch (or 1 1/2 cups ClearJel)",
+        "2 tsp cinnamon",
+        "1/4 tsp nutmeg (used only half the nutmeg, more cinnamon)",
+        "10 cups water",
+        "1/2 tsp salt",
+        "3 T lemon juice",
+        "Apples"
+      ],
+      "directions": [
+        "Bring the sugar, cornstarch, spices, water and salt to a boil and cook until thick. Then add 3 T lemon juice.",
+        "Prepare the apples and pack into quart or pint jars. Pour the sweet mixture over.",
+        "Process 20 minutes in a hot water bath, or 5 minutes at 5 lbs of pressure."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 7 quarts.",
+    "Jill's Notes: She used 2 large Wisconsin apples per quart, cut into small pieces (about 1-inch triangles), shaking the jar to fill it. The syrup was enough for 7+ quarts but not 8.",
+    "Using ClearJel: make it the same way but over medium heat (not high), stirring constantly; it thickens a lot. The Extension recipe adds the apples to the liquid, which she did. It poured into the jars fairly easily but was thicker than the regular recipe."
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "honey-roasted-sweet-potatoes",
+  "title": "Honey Roasted Sweet Potatoes",
+  "category": "Soups, Salads & Veggies",
+  "contributor": null,
+  "preheatF": 425,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 lb red-skinned sweet potatoes",
+        "2 Tbsp olive oil",
+        "2 Tbsp honey",
+        "1 tsp fresh lemon juice",
+        "1 tsp cinnamon",
+        "1/2 tsp salt"
+      ],
+      "directions": [
+        "Preheat the oven to 425°F. Line a large rimmed baking sheet with parchment paper.",
+        "Peel the sweet potatoes, cut into 1-inch chunks and put in a large bowl.",
+        "Whisk the olive oil, honey, lemon juice and cinnamon. Pour over the potatoes and toss to coat.",
+        "Spread on the baking sheet and sprinkle with salt.",
+        "Roast about 20 minutes, flip, and roast 15-20 minutes more until tender.",
+        "Let stand 5 minutes before serving."
+      ]
+    }
+  ],
+  "notes": [
+    "Cut the pieces as evenly as possible so they bake evenly. Makes 8 servings.",
+    "Source: Kristin Maxwell, yellowblissroad.com"
+  ]
+}

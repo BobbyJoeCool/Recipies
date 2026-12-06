@@ -1,0 +1,41 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "rhubarb-bars",
+  "title": "Rhubarb Bars",
+  "category": "Desserts",
+  "contributor": "Brenda Bradley",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Crust",
+      "ingredients": [
+        "1 heaping cup flour",
+        "5 tbsp powdered sugar",
+        "1/2 cup margarine"
+      ],
+      "directions": [
+        "Mix well and press into a 9x13 pan.",
+        "Bake 15-20 minutes at 350°F."
+      ]
+    },
+    {
+      "name": "Filling",
+      "ingredients": [
+        "2 cups sugar",
+        "1/2 tsp salt",
+        "1/3 cup flour",
+        "1 cup mandarin oranges, drained",
+        "2 cups rhubarb, diced",
+        "3 eggs",
+        "3/4 tsp baking powder"
+      ],
+      "directions": [
+        "Mix and pour over the crust.",
+        "Bake another 15-20 minutes."
+      ]
+    }
+  ],
+  "notes": [
+    "The binder says \"1/2 margarine\"; 1/2 cup is assumed."
+  ]
+}

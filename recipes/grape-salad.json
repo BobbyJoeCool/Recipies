@@ -1,0 +1,29 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "grape-salad",
+  "title": "Grape Salad",
+  "category": "Soups, Salads & Veggies",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "8 oz cream cheese",
+        "8 oz sour cream",
+        "1 cup sugar",
+        "8 oz Cool Whip",
+        "4 lbs whole grapes"
+      ],
+      "directions": [
+        "Cream the cream cheese, sugar and sour cream together.",
+        "Fold in the Cool Whip.",
+        "Wash the grapes and dry them well.",
+        "Fold the grapes into the cream mixture."
+      ]
+    }
+  ],
+  "notes": [
+    "From Rose Clark."
+  ]
+}

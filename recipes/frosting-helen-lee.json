@@ -1,0 +1,42 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "frosting-helen-lee",
+  "title": "Frosting",
+  "category": "Desserts",
+  "contributor": "Helen Lee",
+  "preheatF": null,
+  "components": [
+    {
+      "name": "White",
+      "ingredients": [
+        "1/2 tsp almond flavoring",
+        "4 1/2 cups powdered sugar",
+        "1/2 cup soft butter",
+        "5-6 T milk"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Chocolate",
+      "ingredients": [
+        "4 cups powdered sugar",
+        "1/2 cup cocoa",
+        "7 T milk",
+        "1/2 cup butter",
+        "1/2 tsp almond flavor"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Peanut Butter",
+      "ingredients": [
+        "1/2 cup peanut butter",
+        "No butter"
+      ],
+      "directions": [
+        "Beat everything together until smooth."
+      ]
+    }
+  ],
+  "notes": []
+}

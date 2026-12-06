@@ -1,0 +1,54 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "almond-sugar-cookies",
+  "title": "Almond Sugar Cookies",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Almond Sugar Cookies",
+      "ingredients": [
+        "1/2 cup unsalted butter, room temperature",
+        "1/2 cup vegetable oil",
+        "1/2 cup confectioners sugar",
+        "1/2 cup granulated sugar, plus 1/2 cup for rolling the cookies",
+        "1 large egg, room temperature",
+        "1/2 tsp pure vanilla extract",
+        "1 tsp almond extract",
+        "2 1/4 cups all-purpose flour",
+        "1/2 tsp salt",
+        "1/2 tsp baking soda",
+        "1/2 tsp cream of tartar"
+      ],
+      "directions": [
+        "Preheat the oven to 350°F and line a cookie sheet with a nonstick silicone mat or parchment paper.",
+        "In a stand mixer with the paddle attachment, cream together the vegetable oil, butter, confectioners sugar and granulated sugar.",
+        "Add the egg, almond extract and vanilla and mix until incorporated.",
+        "With the mixer on low, gradually add the flour, salt, baking soda and cream of tartar. Mix just until the dough comes together.",
+        "Scoop the dough with a cookie scoop, roll into balls, and roll each ball in granulated sugar. Place on the cookie sheet and flatten gently with the bottom of a glass.",
+        "Bake 12 minutes, just until done. The edges shouldn't brown much. Cool on a rack, then frost if desired."
+      ]
+    },
+    {
+      "name": "Almond Buttercream Frosting",
+      "ingredients": [
+        "1/2 cup unsalted butter, room temperature",
+        "1/2 tsp pure almond extract",
+        "1/4 tsp salt",
+        "2 cups confectioners sugar, sifted",
+        "3-4 Tbsp milk (start with 3)"
+      ],
+      "directions": [
+        "Put the butter, sifted confectioners sugar and salt in the mixer with the whisk attachment. Whisk on low at first so the sugar doesn't fly everywhere, then gradually turn it up to high until thoroughly combined.",
+        "Add the almond extract and milk and whisk on high for at least 2 minutes, until fluffy.",
+        "Frost the cookies and decorate as desired."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 24 cookies.",
+    "Unfrosted cookies and the cookie dough can both be frozen for up to 3 months. Store in an airtight container for 4-5 days.",
+    "Source: Stuck On Sweet (stuckonsweet.com)"
+  ]
+}

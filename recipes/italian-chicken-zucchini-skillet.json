@@ -1,0 +1,39 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "italian-chicken-zucchini-skillet",
+  "title": "Italian Chicken Zucchini Skillet",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 Tbsp olive oil",
+        "1 lb boneless skinless chicken breasts, cut into bites",
+        "1 tsp Italian seasoning",
+        "4 cups zucchini",
+        "2 garlic cloves, minced",
+        "1 (15 oz) can diced tomatoes",
+        "1 Tbsp tomato paste",
+        "1/2 cup chicken stock",
+        "2 Tbsp butter",
+        "1/4 cup fresh basil",
+        "Salt and pepper to taste"
+      ],
+      "directions": [
+        "Heat the olive oil in a large skillet over medium-high heat. Add the chicken bites and season with Italian seasoning, salt and pepper.",
+        "Cook about 5 minutes per side until golden. Remove and set aside.",
+        "Add the rest of the olive oil to the pan. Add the zucchini and cook until tender.",
+        "Add the garlic and cook until fragrant, about 2 minutes.",
+        "Pour in the chicken stock and mix well, then add the tomato paste and diced tomatoes.",
+        "Return the chicken to the pan and simmer about 5 minutes.",
+        "Turn off the heat, stir in the butter, and garnish with fresh basil."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 4 servings.",
+    "Source: Ioana Borcea, lowcarbspark.com"
+  ]
+}

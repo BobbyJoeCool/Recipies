@@ -1,0 +1,38 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "waffles",
+  "title": "Waffles",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cups all-purpose flour",
+        "1 Tbsp white sugar",
+        "4 tsp baking powder",
+        "1/4 tsp salt",
+        "2 eggs",
+        "1 tsp pure vanilla extract",
+        "1/2 cup butter, melted",
+        "1 3/4 cups milk"
+      ],
+      "directions": [
+        "Preheat the waffle iron and spray it or brush with melted butter.",
+        "Whisk the flour, sugar, baking powder and salt.",
+        "In another bowl, beat the eggs with a mixer until light, fluffy and pale.",
+        "Add the vanilla to the eggs.",
+        "Mix the egg mixture into the dry mixture.",
+        "Add the butter and milk and blend until just smooth.",
+        "Let the batter sit about 5 minutes.",
+        "Pour onto the hot iron and cook until golden brown.",
+        "Serve with maple syrup and butter, or fruit and whipped cream."
+      ]
+    }
+  ],
+  "notes": [
+    "To keep waffles warm and crisp, set them right on the rack of an oven on its lowest \"warm\" setting.",
+    "Source: Kasey Schwartz, allthingsmamma.com"
+  ]
+}

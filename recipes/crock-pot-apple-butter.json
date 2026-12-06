@@ -1,0 +1,27 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "crock-pot-apple-butter",
+  "title": "Crock Pot Apple Butter",
+  "category": "Canning",
+  "contributor": "Russ Bradley",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "Apples, with skins but no seeds (enough to fill a blender)",
+        "1/2 to 3/4 cup sugar",
+        "1/2 to 3/4 cup water",
+        "4 tsp cinnamon",
+        "1/4 tsp cloves",
+        "1/4 tsp salt"
+      ],
+      "directions": [
+        "Fill a blender with apples. Add sugar, water, and spices to taste. Blend well.",
+        "Pour into a crock pot and cook until done.",
+        "Put in jars and seal, then give the jars a water bath for 5 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

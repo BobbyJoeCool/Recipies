@@ -1,0 +1,32 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sugar-cookies-grandma-lois",
+  "title": "Sugar Cookies",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup sugar",
+        "1 cup butter",
+        "1 cup powdered sugar",
+        "2 eggs",
+        "1 cup oil",
+        "1 tsp vanilla",
+        "4 1/2 cups flour",
+        "1 tsp baking soda",
+        "1 tsp cream of tartar",
+        "1/4 tsp salt"
+      ],
+      "directions": [
+        "Mix sugars and butter well. Add eggs, oil, and vanilla.",
+        "Add flour, baking soda, cream of tartar, and salt. Chill overnight.",
+        "Roll into balls, dip in sugar, and flatten with the bottom of a glass.",
+        "Bake at 350°F for 7-9 minutes or until done."
+      ]
+    }
+  ],
+  "notes": []
+}

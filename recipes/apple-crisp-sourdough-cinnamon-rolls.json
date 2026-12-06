@@ -1,0 +1,75 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "apple-crisp-sourdough-cinnamon-rolls",
+  "title": "Apple Crisp Sourdough Cinnamon Rolls",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Dough",
+      "ingredients": [
+        "310 g warm milk (1 1/4 cups)",
+        "57 g unsalted butter, melted (1/4 cup)",
+        "1 large egg",
+        "100 g sugar (1/2 cup)",
+        "5 g salt (1 tsp)",
+        "200 g active sourdough starter (scant 1 cup)",
+        "650 g all-purpose flour (4 2/3 cups)"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Filling",
+      "ingredients": [
+        "300 g apples, peeled and diced (about 3 apples)",
+        "220 g brown sugar (1 cup)",
+        "113 g unsalted butter, softened (1/2 cup)",
+        "8 g cinnamon (1 Tbsp)",
+        "1/4 tsp nutmeg",
+        "1/4 tsp ginger"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Oat Crumble Topping",
+      "ingredients": [
+        "90 g old fashioned oats (1 cup)",
+        "65 g granulated sugar (1/3 cup)",
+        "70 g all-purpose flour (1/2 cup)",
+        "2 g cinnamon (1 tsp)",
+        "75 g butter (5 Tbsp)"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Brown Butter Cream Cheese Icing",
+      "ingredients": [
+        "114 g butter (1/2 cup)",
+        "114 g cream cheese (4 oz)",
+        "240 g powdered sugar (1 3/4 cups)",
+        "60 g milk (1/4 cup)"
+      ],
+      "directions": [
+        "The night before: mix the milk, melted butter, egg, sugar, salt, active starter and flour. Knead with a dough hook on speed 1-2 for 3-5 minutes (or by hand about 5 minutes) into a smooth, soft ball.",
+        "Put the dough in a covered bowl or 2-quart container and let it rise overnight (ideally around 70°F) 8-12 hours, until doubled.",
+        "Also the night before, brown the icing butter: melt the cubed butter in a light-colored pan over medium heat, stirring often, about 5 minutes until the milk solids are golden and it smells nutty. Cover and chill overnight.",
+        "In the morning, punch down the dough and roll it into a 12x18 rectangle on a floured surface. Spread with the softened butter.",
+        "Mix the brown sugar, cinnamon, nutmeg and ginger and sprinkle over the butter. Scatter the diced apples on top.",
+        "Roll up from the long side. Cut into 12 rolls (cut 1.5-inch strips or use floss) and place in a greased 9x13 pan. Cover and let rise in a warm spot 1-2 hours until puffy.",
+        "Before baking, make the crumble: stir the oats, sugar, flour and cinnamon, cut in the butter until crumbly, and sprinkle over the rolls.",
+        "Bake at 350°F for 27-30 minutes, until golden and 190°F inside.",
+        "While they bake, soften the brown butter and cream cheese, beat until smooth, then beat in the powdered sugar and milk.",
+        "Cool the rolls 5-10 minutes and drizzle with icing."
+      ]
+    }
+  ],
+  "notes": [
+    "If your kitchen is over 75°F, shorten the rise or cut the starter to 150 g. Use a strong starter that doubles.",
+    "Make-ahead: bake fully the day before, then rewarm covered at 350°F for 8-10 minutes (brush the tops with a little water first). Or refrigerate the shaped rolls overnight (no more than 12 hours) and bake straight from the fridge, not in a glass pan.",
+    "Source: Emily Christensen, countryroadssourdough.com"
+  ],
+  "tags": [
+    "sourdough"
+  ]
+}

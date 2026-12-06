@@ -1,0 +1,33 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "15-minute-pickle-relish",
+  "title": "15 Minute Pickle Relish",
+  "category": "Canning",
+  "contributor": "Grandma Schwerin",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2-4 large cucumbers, seeds removed",
+        "8 onions",
+        "2 bunches celery",
+        "2 green peppers",
+        "2 red peppers",
+        "1/4 cup salt (or less)",
+        "5 cups sugar",
+        "4 cups vinegar",
+        "2 tbsp mustard seed",
+        "1 tbsp celery seed",
+        "1 tsp salt"
+      ],
+      "directions": [
+        "Grind the vegetables. Let stand 3 hours in 1/4 cup salt (or less).",
+        "Drain well and press out the liquid.",
+        "Bring vinegar, sugar, 1 tsp salt, mustard seed, and celery seed to a boil. Add the relish mixture.",
+        "Boil another 15-20 minutes and seal in jars."
+      ]
+    }
+  ],
+  "notes": []
+}

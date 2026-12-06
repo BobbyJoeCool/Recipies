@@ -1,0 +1,28 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "scotcheroos",
+  "title": "Scotcheroos",
+  "category": "Desserts",
+  "contributor": "Mike Kohlmeyer",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup sugar",
+        "1 cup creamy peanut butter",
+        "1 cup light corn syrup",
+        "6 cups Rice Krispies",
+        "1 cup chocolate chips",
+        "1 cup butterscotch chips"
+      ],
+      "directions": [
+        "Heat corn syrup and sugar over medium heat until it comes to a boil.",
+        "Stir in peanut butter until well blended. Pour over the cereal and mix.",
+        "Press into a greased 9x13 pan.",
+        "Melt the chips in the microwave for 2 minutes. Stir until smooth and spread over the cereal mixture."
+      ]
+    }
+  ],
+  "notes": []
+}

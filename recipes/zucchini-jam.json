@@ -1,0 +1,32 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "zucchini-jam",
+  "title": "Zucchini Jam",
+  "category": "Canning",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "6 cups zucchini, peeled and chopped",
+        "1 cup water",
+        "6 cups sugar",
+        "2 tbsp lemon juice",
+        "1 (20 oz) can crushed pineapple, drained",
+        "1 pkg apricot jello",
+        "1 pkg Sure-Jell"
+      ],
+      "directions": [
+        "Boil the zucchini in 1 cup water for one minute.",
+        "Add sugar, lemon juice, and pineapple. Boil 6 minutes.",
+        "Add the jello and Sure-Jell and stir until dissolved.",
+        "Put into clean jars."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes about 6 jars. Also good as an ice cream topping.",
+    "The binder lists \"1 pkg. apricot jello\" and the directions say to add the Sure-Jell; both go in."
+  ]
+}

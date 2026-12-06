@@ -1,0 +1,33 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "philly-cheesesteak-tortellini",
+  "title": "Philly Cheesesteak Tortellini",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 tsp olive oil",
+        "1 (4-count) package Philly sirloin steaks",
+        "1 green bell pepper",
+        "1 yellow onion",
+        "1 1/2 tsp Montreal steak seasoning",
+        "1 (19 oz) bag frozen cheese tortellini",
+        "1 pint heavy cream",
+        "1 cup shredded provolone cheese"
+      ],
+      "directions": [
+        "Heat the oil in a large saute pan over medium-high heat. Put the steaks on one side and the peppers and onions on the other. Sprinkle the steak seasoning over everything.",
+        "Cook the steaks according to the package. By then the peppers and onions will be crisp-tender. Stir the steaks and veggies together.",
+        "Add the frozen tortellini and cream. Bring to a boil, reduce to a simmer, cover and cook 10 minutes, stirring now and then so it doesn't stick.",
+        "When the tortellini is cooked through, sprinkle on the cheese, cover again and heat just until melted. Serve."
+      ]
+    }
+  ],
+  "notes": [
+    "Leftover roast beef or steak works too: start at step 2 and add the meat with the tortellini and cream. Half-and-half can replace the cream, but the sauce won't be as rich. Makes 6 servings.",
+    "Source: accidentalhappybaker.com"
+  ]
+}

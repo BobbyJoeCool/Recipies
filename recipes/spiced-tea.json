@@ -1,0 +1,25 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "spiced-tea",
+  "title": "Spiced Tea",
+  "category": "Miscellaneous",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cups Tang",
+        "1 cup instant tea",
+        "1 cup lemonade mix",
+        "1 1/4 cups sugar",
+        "1/2 tsp cloves",
+        "2 tsp cinnamon"
+      ],
+      "directions": [
+        "Mix all together and store in an airtight container."
+      ]
+    }
+  ],
+  "notes": []
+}

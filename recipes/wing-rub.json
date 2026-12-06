@@ -1,0 +1,28 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "wing-rub",
+  "title": "Wing Rub",
+  "category": "Miscellaneous",
+  "contributor": "Devin",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "Lawry's",
+        "Pepper",
+        "Chili powder",
+        "Ground mustard",
+        "Italian seasoning",
+        "Brown sugar (about half of the total)",
+        "Baking powder (about 1 tablespoon)",
+        "Garlic powder",
+        "Onion powder"
+      ],
+      "directions": [
+        "Mix together. \"Usually it's about a tablespoon of baking powder and about half the total is brown sugar. Everything else is eyeballed.\""
+      ]
+    }
+  ],
+  "notes": []
+}

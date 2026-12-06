@@ -1,0 +1,34 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "gooey-cake-mix-bars",
+  "title": "Gooey Cake Mix Bars",
+  "category": "Desserts",
+  "contributor": "Alyn Parker",
+  "preheatF": 300,
+  "components": [
+    {
+      "name": "Bottom",
+      "ingredients": [
+        "1 box cake mix (strawberry was \"the best\")",
+        "1 egg",
+        "1 stick unsalted butter, melted"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Top",
+      "ingredients": [
+        "8 oz cream cheese",
+        "4 cups powdered sugar",
+        "2 eggs"
+      ],
+      "directions": [
+        "Preheat the oven to 300°F.",
+        "Mix the cake mix, egg and melted butter in one bowl. Grease a 9x13 pan (or any pan that isn't too small) and press it into the bottom.",
+        "In another bowl, mix the cream cheese, powdered sugar and eggs until very creamy.",
+        "Pour it on top and bake 50 minutes, or until the top is golden brown. Let it cool all the way before serving."
+      ]
+    }
+  ],
+  "notes": []
+}

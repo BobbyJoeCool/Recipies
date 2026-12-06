@@ -1,0 +1,31 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sugar-cookies-helen-bradley",
+  "title": "Sugar Cookies",
+  "category": "Desserts",
+  "contributor": "Helen Bradley",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cups sugar",
+        "1 cup butter",
+        "3 eggs, well beaten",
+        "1 tsp baking powder",
+        "1 cup sour milk or buttermilk",
+        "1 1/2 tsp baking soda",
+        "1 tsp vanilla",
+        "3 1/2 cups flour (may need a little more)"
+      ],
+      "directions": [
+        "Mix in the order given.",
+        "Drop by teaspoonfuls on a greased cookie sheet.",
+        "Bake at 350°F for 7-9 minutes."
+      ]
+    }
+  ],
+  "notes": [
+    "Helen Bradley is Russ's mom."
+  ]
+}

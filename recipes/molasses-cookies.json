@@ -1,0 +1,28 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "molasses-cookies",
+  "title": "Molasses Cookies",
+  "category": "Desserts",
+  "contributor": "Grandma Schwerin",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cups sugar",
+        "1 cup butter",
+        "2 eggs",
+        "1/2 cup molasses",
+        "7 tbsp hot water",
+        "1 tbsp baking soda, dissolved in the hot water",
+        "Pinch of salt",
+        "3 1/2 to 4 1/2 cups flour"
+      ],
+      "directions": [
+        "Mix all together.",
+        "Put on a greased cookie sheet. Bake at 350°F for 7-9 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

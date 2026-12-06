@@ -1,0 +1,39 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "the-best-chocolate-chip-cookies",
+  "title": "The Best Chocolate Chip Cookies",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cups all-purpose flour (spooned and leveled)",
+        "2 tsp cornstarch",
+        "1 tsp baking soda",
+        "1/2 tsp salt",
+        "3/4 cup unsalted butter, softened but still slightly cool",
+        "3/4 cup packed light brown sugar",
+        "1/4 cup granulated sugar",
+        "1 large egg",
+        "2 tsp vanilla extract",
+        "1 1/2 cups semi-sweet or bittersweet chocolate chips, plus extra for the tops"
+      ],
+      "directions": [
+        "Whisk the flour, cornstarch, baking soda and salt.",
+        "Beat the butter and both sugars until fluffy and lighter in color. Add the egg and vanilla and mix on medium-low, scraping the bowl.",
+        "On low, mix in the dry ingredients until just combined. Stir in the chocolate chips.",
+        "Bake right away, or chill the dough 30 minutes to 48 hours.",
+        "Preheat the oven to 350°F.",
+        "Roll rounded tablespoons into balls on parchment-lined sheets. Press a few extra chips on top if desired.",
+        "Bake 8-10 minutes, until barely golden at the edges. The centers won't look set; slightly underbaking keeps them soft.",
+        "Cool on the sheet 5 minutes, then move to a rack."
+      ]
+    }
+  ],
+  "notes": [
+    "Baked cookies freeze well in an airtight container for up to 3 months.",
+    "Source: Kristine Rosenblatt, kristineskitchenblog.com"
+  ]
+}

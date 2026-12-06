@@ -1,0 +1,26 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "salted-nut-roll",
+  "title": "Salted Nut Roll",
+  "category": "Desserts",
+  "contributor": "Helen Lee",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 can Eagle Brand milk",
+        "1 bag peanut butter chips",
+        "1/2 bag mini marshmallows",
+        "1 jar dry roasted peanuts"
+      ],
+      "directions": [
+        "Melt Eagle Brand milk, peanut butter chips, and marshmallows in a saucepan.",
+        "Spread half the jar of peanuts in a greased 9x13 pan. Pour the mixture over the peanuts.",
+        "Sprinkle the rest of the peanuts on top.",
+        "Refrigerate to set."
+      ]
+    }
+  ],
+  "notes": []
+}

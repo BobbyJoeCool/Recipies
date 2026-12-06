@@ -4,20 +4,21 @@
   "title": "Cured Turkey",
   "category": "Entrees",
   "contributor": "Russ Bradley",
-  "preheatF": null,
+  "preheatF": 350,
   "components": [
     {
       "name": null,
       "ingredients": [
         "10–12 lb turkey",
-        "2⅛ cups Morton Tender Quick salt (use 1 cup per 5 lbs of turkey)",
+        "2 1/2 cups Morton Tender Quick salt (use 1 cup per 5 lbs of turkey)",
         "Water to cover"
       ],
       "directions": [
         "Place turkey in a cooler and cover with water.",
         "Add Tender Quick salt (1 cup per 5 lbs of turkey).",
         "Let sit in a cool area for 24–48 hours.",
-        "Rinse turkey well and place in roasting pan to cook as desired."
+        "Rinse turkey well and place in a roasting pan.",
+        "Cook at 350°F until the timer pops out."
       ]
     }
   ],

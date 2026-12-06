@@ -1,0 +1,27 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "cake-balls",
+  "title": "Cake Balls",
+  "category": "Desserts",
+  "contributor": "Melissa and Nate Hunemuller",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cake mix",
+        "1 can frosting",
+        "Almond bark"
+      ],
+      "directions": [
+        "Make the cake as directed on the box. Place paper towels in the bottom of the cake pan, then bake.",
+        "Within ten minutes of cooling, flip the cake over and cut off the outer layer.",
+        "Put the cake in a bowl and crumble it with a mixer.",
+        "Add 1/2 can of frosting and mix. If it isn't sticking together yet, add a little more frosting.",
+        "Use an ice cream scoop to make the balls. Place them on a cookie sheet and put them in the freezer.",
+        "Melt almond bark and drizzle over or dip the balls."
+      ]
+    }
+  ],
+  "notes": []
+}

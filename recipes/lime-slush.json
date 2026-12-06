@@ -1,0 +1,25 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "lime-slush",
+  "title": "Lime Slush",
+  "category": "Miscellaneous",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "6 oz can limeade",
+        "12 oz can lemonade",
+        "1 cup vodka (lime)",
+        "1 cup sugar",
+        "7 cups water"
+      ],
+      "directions": [
+        "Mix in a gallon jug and store in the freezer.",
+        "Serve with 7-Up or Sprite."
+      ]
+    }
+  ],
+  "notes": []
+}

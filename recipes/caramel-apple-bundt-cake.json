@@ -1,0 +1,45 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "caramel-apple-bundt-cake",
+  "title": "Caramel Apple Bundt Cake",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 325,
+  "components": [
+    {
+      "name": "Cake",
+      "ingredients": [
+        "2 cups sugar",
+        "1 1/2 cups vegetable oil",
+        "3 large eggs, room temperature",
+        "2 tsp vanilla extract",
+        "3 cups all-purpose flour",
+        "1 tsp baking soda",
+        "1 tsp ground cinnamon",
+        "1 tsp salt",
+        "3 medium apples, peeled, cored and chopped"
+      ],
+      "directions": [
+        "Grease a 9-inch Bundt pan. Beat the first 4 ingredients until light in color, about 3 minutes.",
+        "Add the flour, baking soda, cinnamon and salt and beat just until combined (it's a very thick batter). Stir in the apples and pour into the pan.",
+        "Bake at 325°F for 60-65 minutes, until a tester comes out clean. Cool in the pan 20 minutes, then turn out onto a plate."
+      ]
+    },
+    {
+      "name": "Glaze",
+      "ingredients": [
+        "1 stick unsalted butter",
+        "2 tsp heavy cream",
+        "1/2 cup packed brown sugar",
+        "1 tsp vanilla extract"
+      ],
+      "directions": [
+        "Heat the butter, cream and brown sugar over medium-high, whisking constantly, until it boils. Add the vanilla and boil, whisking, a minute or two until the sugar dissolves.",
+        "Remove from heat and let sit 10 minutes to thicken. Cool the turned-out cake 5 minutes, then drizzle the glaze over it."
+      ]
+    }
+  ],
+  "notes": [
+    "Source: Old Fashioned Recipes"
+  ]
+}

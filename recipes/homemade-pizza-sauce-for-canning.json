@@ -1,0 +1,44 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "homemade-pizza-sauce-for-canning",
+  "title": "Homemade Pizza Sauce for Canning",
+  "category": "Canning",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "15 lbs fresh Roma tomatoes",
+        "3 large onions, minced (about 3 cups)",
+        "4 cloves garlic, minced",
+        "6 Tbsp olive oil",
+        "2 tsp peppercorns, cracked",
+        "2 tsp sugar",
+        "2 Tbsp oregano",
+        "4 Tbsp parsley, chopped",
+        "2 Tbsp basil, chopped",
+        "2 tsp rosemary",
+        "2 tsp sea salt",
+        "1 Tbsp pure lemon juice (for EACH jar)"
+      ],
+      "directions": [
+        "Peel and puree the tomatoes; set aside.",
+        "Saute the onions and garlic in the olive oil in a large stockpot over medium heat until translucent and tender.",
+        "Add the tomato puree and mix well.",
+        "Add the remaining dry ingredients and stir.",
+        "Bring to a boil, then simmer on medium-low about 2+ hours, stirring occasionally, until reduced by at least half.",
+        "At the thickness you want, put 1 Tbsp lemon juice in each hot sterile jar and ladle in the sauce, leaving 1/2-inch headspace.",
+        "Wipe the rims, put on lids and tighten finger tight.",
+        "Process in a water bath canner for 25 minutes once boiling.",
+        "Cool on a towel on the counter 12-24 hours.",
+        "Check seals, label and store."
+      ]
+    }
+  ],
+  "notes": [
+    "Herb amounts can be adjusted to taste, but processing time should not be changed. Makes 7 pints.",
+    "Big-batch notes (handwritten): big oval wash tub; heaping 1/2 cup parsley; just barely 1/2 c of oregano and basil; 1/8 c minced garlic from the jar.",
+    "Source: Dianne @ Hidden Springs Homestead"
+  ]
+}

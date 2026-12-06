@@ -1,0 +1,29 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "date-balls",
+  "title": "Date Balls",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "30 dates (1/2 lb), cut fine",
+        "2 eggs",
+        "1 cup sugar",
+        "1 tbsp margarine",
+        "1 tsp vanilla",
+        "Nuts (optional)",
+        "3 cups Rice Krispies",
+        "Coconut or nuts, for rolling"
+      ],
+      "directions": [
+        "Cook dates, eggs, sugar, and margarine until thick.",
+        "Remove from heat and add vanilla, nuts, and Rice Krispies. Mix well.",
+        "Make into balls and roll in coconut or nuts."
+      ]
+    }
+  ],
+  "notes": []
+}

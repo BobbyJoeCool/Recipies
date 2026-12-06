@@ -1,0 +1,35 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "rhubarb-coffee-cake",
+  "title": "Rhubarb Coffee Cake",
+  "category": "Breads & Rolls",
+  "contributor": "Grandma Schwerin",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 1/2 cups brown sugar",
+        "2/3 cup oil",
+        "1 cup buttermilk",
+        "1 tsp baking soda",
+        "1 tsp cinnamon",
+        "1 1/2 cups cut rhubarb",
+        "1 egg",
+        "1 tsp vanilla",
+        "2 1/2 cups flour",
+        "1 tsp salt",
+        "1/2 cup nuts",
+        "1/2 cup sugar mixed with 1 tsp cinnamon, for the topping"
+      ],
+      "directions": [
+        "Beat brown sugar, egg, oil, and vanilla. Add buttermilk.",
+        "Add flour, salt, baking soda, and cinnamon. Mix well.",
+        "Add nuts and rhubarb and mix well.",
+        "Pour into a greased 9x13 pan. Sprinkle with the sugar and cinnamon mixture.",
+        "Bake at 350°F for 45 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

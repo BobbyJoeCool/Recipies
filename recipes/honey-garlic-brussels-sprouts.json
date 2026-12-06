@@ -1,0 +1,32 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "honey-garlic-brussels-sprouts",
+  "title": "Honey Garlic Brussels Sprouts",
+  "category": "Soups, Salads & Veggies",
+  "contributor": null,
+  "preheatF": 400,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 lb Brussels sprouts, trimmed and halved",
+        "1/4 cup honey",
+        "3 cloves garlic, minced",
+        "3 Tbsp olive oil",
+        "Salt and pepper to taste"
+      ],
+      "directions": [
+        "Preheat the oven to 400°F.",
+        "Clean the Brussels sprouts and cut them in half.",
+        "In a bowl, mix the olive oil, honey, garlic, salt and pepper.",
+        "Toss the sprouts in the honey garlic mixture until well coated.",
+        "Spread them on a baking sheet in a single layer.",
+        "Roast 20-25 minutes, tossing halfway, until golden and caramelized."
+      ]
+    }
+  ],
+  "notes": [
+    "Use similar-size sprouts for even cooking. Leftovers keep in the fridge up to 3 days. Makes 4 servings.",
+    "Source: found online"
+  ]
+}

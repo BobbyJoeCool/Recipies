@@ -1,0 +1,38 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "the-best-yeast-rolls",
+  "title": "The Best Yeast Rolls",
+  "category": "Breads & Rolls",
+  "contributor": null,
+  "preheatF": 375,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1/2 cup whole milk",
+        "1/2 cup granulated sugar",
+        "1/4 cup butter, melted",
+        "1 1/2 tsp salt",
+        "1/2 cup water (105-115°F)",
+        "2 packages active dry yeast",
+        "2 large eggs, lightly beaten",
+        "4 1/2 cups all-purpose flour (may need a little more)"
+      ],
+      "directions": [
+        "Bring the milk just to a boil in a small saucepan. Remove from heat and stir in the sugar, butter and salt. Cool to lukewarm (no hotter than 115°F).",
+        "Mix the warm water and yeast and let sit a few minutes.",
+        "Pour the yeast into a stand mixer bowl. Add the milk mixture, eggs and 2 cups of flour and beat with the paddle until mixed.",
+        "Gradually beat in the remaining 2 1/2 cups flour (you may need a little less).",
+        "Knead with the dough hook on speed 2 for about 7 minutes, or by hand on a floured surface for 8-10 minutes.",
+        "Place in a buttered bowl, turn to coat, cover and let rise in a warm place 1 hour.",
+        "Punch down and divide into balls of about 2-3 Tbsp each. Place in a greased 9x13 pan (5 rows of 4). Cover and let rise 1 hour.",
+        "About 10 minutes before baking, preheat the oven to 375°F.",
+        "Bake 20-25 minutes until golden on top. Brush with butter and serve."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 20 rolls.",
+    "Source: spicysouthernkitchen.com"
+  ]
+}

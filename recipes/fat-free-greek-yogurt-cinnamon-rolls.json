@@ -1,0 +1,59 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "fat-free-greek-yogurt-cinnamon-rolls",
+  "title": "Fat Free Greek Yogurt Cinnamon Rolls",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Dough",
+      "ingredients": [
+        "3 1/2 cups bread flour (420 g), sifted and leveled",
+        "2 tsp instant yeast",
+        "2 Tbsp sugar",
+        "1 tsp salt",
+        "1 1/3 cups fat free Greek yogurt (333 g), plain, excess liquid drained",
+        "1/2 cup water or milk of choice"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Filling",
+      "ingredients": [
+        "3 Tbsp brown sugar (or granulated monk fruit sweetener)",
+        "1 Tbsp cinnamon"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Simple Glaze",
+      "ingredients": [
+        "1 cup powdered sugar (or powdered monk fruit sweetener)",
+        "2 Tbsp milk of choice"
+      ],
+      "directions": [
+        "Mix the flour, yeast, sugar and salt in a stand mixer bowl.",
+        "Add the Greek yogurt.",
+        "Knead on low (speed 2) and add the water a few tablespoons at a time. More or less may be needed.",
+        "Knead 8-10 minutes, until the dough pulls away from the bowl and forms a slightly bumpy but stretchy, supple ball.",
+        "Place in a lightly greased bowl and let rise until doubled, 60-90 minutes, somewhere warm (like a microwave with a bowl of hot water).",
+        "Mix the filling while it rises.",
+        "Punch down the dough and roll it on a well-floured surface to about 18x10 inches.",
+        "Spray or brush the surface with water or milk, just enough for the sugar to stick, and spread the filling over it.",
+        "Roll up from the long side and pinch the seam. Cut into 12 rolls with string or floss.",
+        "Line a 9x12 pan or quarter sheet pan with parchment and place the rolls swirl side up, about 1/2 inch apart.",
+        "Let rise about 30 minutes until puffy. Near the end, preheat the oven to 350°F.",
+        "Bake 15-20 minutes until golden.",
+        "Mix the powdered sugar and milk (more sugar for thicker, more milk for thinner) and glaze once the rolls are cool enough to handle."
+      ]
+    }
+  ],
+  "notes": [
+    "About 173 calories and 8 g protein per roll.",
+    "Source: All Purpose Veggies (allpurposeveggies.com)"
+  ],
+  "tags": [
+    "high-protein"
+  ]
+}

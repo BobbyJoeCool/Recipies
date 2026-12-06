@@ -1,0 +1,39 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sourdough-cinnamon-raisin-swirl-bread",
+  "title": "Sourdough Cinnamon-Raisin Swirl Bread",
+  "category": "Breads & Rolls",
+  "contributor": null,
+  "preheatF": 425,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "120 grams raisins (2/3-3/4 cup), soaked in warm water 30 minutes, then drained",
+        "230 grams sourdough starter (fed within the last 24 hours)",
+        "430 grams all-purpose flour",
+        "35 grams maple syrup (2 Tbsp)",
+        "4 grams kosher salt",
+        "245 grams water (lukewarm)",
+        "1 Tbsp ground cinnamon",
+        "1/3 cup granulated sugar",
+        "Neutral oil for coating the bowl"
+      ],
+      "directions": [
+        "Mix and autolyse: In a large bowl, combine the starter, flour, water, drained raisins, salt and maple syrup. Turn out onto a lightly floured surface and knead (by hand or with a bench scraper) until as smooth as possible. Lightly oil the bowl, return the dough, cover and let sit 1 hour.",
+        "Stretch and fold: With a wet hand, stretch one side of the dough up until it resists and fold it over itself. Repeat 3-4 times around the bowl. Cover and wait 30 minutes. Do 3 sets, 30 minutes apart, over about 1 1/2 hours.",
+        "Bulk fermentation: Let the dough proof until ready to shape, about 1-2 hours in a warm (about 75°F) kitchen. To check, poke it with a floured finger: if it springs back slowly or not completely, it's ready. In a cooler kitchen it can go overnight, or in the fridge to slow it down.",
+        "Shape: Turn the dough onto a lightly floured surface. Gently stretch it into a large rectangle. Mix the cinnamon and sugar and sprinkle it over the whole surface. Fold the dough in thirds, then roll it up from one end into a log and pinch the seams.",
+        "Final proof: Place seam side down in an oiled loaf pan. Cover and proof 1 more hour, until visibly risen.",
+        "Bake: Preheat to 425°F. Slash the top lengthwise, a little off center. Bake 10 minutes, then lower to 400°F and bake 30-40 minutes more, until golden brown or 180°F in the center. Cool on a rack."
+      ]
+    }
+  ],
+  "notes": [
+    "Kneading after mixing isn't strictly needed. A glass or steel bowl doesn't need oiling. You can shape, cover the pan and refrigerate overnight, then bake the next day.",
+    "Source: Jean, Lemons + Anchovies (lemonsandanchovies.com)"
+  ],
+  "tags": [
+    "sourdough"
+  ]
+}

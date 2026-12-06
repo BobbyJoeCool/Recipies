@@ -1,0 +1,29 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "dill-pickles",
+  "title": "Dill Pickles",
+  "category": "Canning",
+  "contributor": "Brenda Bradley",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "13 cups water",
+        "6 cups vinegar",
+        "1 cup pickling salt",
+        "Washed cucumbers",
+        "Garlic cloves",
+        "Dill",
+        "Alum"
+      ],
+      "directions": [
+        "In the bottom of each clean jar, put a sprig of dill and a split garlic clove. Fill the jar with cucumbers.",
+        "Spread 3/4 tsp alum in each jar over the pickles.",
+        "Boil the water, vinegar, and pickling salt. Pour the boiling solution over the pickles.",
+        "Put on the seal and lid and tighten. (If sealed right, the top will suck down.)"
+      ]
+    }
+  ],
+  "notes": []
+}

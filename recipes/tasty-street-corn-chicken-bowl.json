@@ -1,0 +1,58 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "tasty-street-corn-chicken-bowl",
+  "title": "Tasty Street Corn Chicken Bowl",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": "Marinated Chicken",
+      "ingredients": [
+        "4 boneless, skinless chicken thighs",
+        "1 Tbsp fresh lime juice",
+        "1 Tbsp avocado oil",
+        "1 tsp chili powder",
+        "1 tsp ground cumin",
+        "1/2 tsp garlic powder (or 2 cloves garlic, minced)",
+        "1/2 tsp salt",
+        "1/4 tsp ground black pepper"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Street Corn Mix",
+      "ingredients": [
+        "1 cup sweet corn kernels (grilled, or sauteed from frozen)",
+        "1/4 cup sliced red onion",
+        "1/2 cup sour cream, divided",
+        "2 Tbsp mayonnaise",
+        "1/2 cup crumbled Cotija cheese, plus extra for topping",
+        "1 tsp chili powder",
+        "Salt and pepper",
+        "1 Tbsp lime juice (to taste)"
+      ],
+      "directions": []
+    },
+    {
+      "name": "For Serving",
+      "ingredients": [
+        "3 cups prepared rice",
+        "Fresh cilantro leaves",
+        "Lime wedges (1 lime)",
+        "Reserved sour cream and Cotija"
+      ],
+      "directions": [
+        "Combine the lime juice, avocado oil, chili powder, cumin, garlic, salt and pepper. Toss the chicken in it, cover and refrigerate 15-30 minutes.",
+        "Heat a skillet over medium-high heat with a touch of oil. Sear the chicken 8-10 minutes per side until cooked through and browned. Rest 5-10 minutes, then slice into strips.",
+        "Mix the corn, onion, sour cream, mayonnaise, Cotija and chili powder. Season with salt, pepper and lime juice.",
+        "Warm the rice with a splash of water and fluff it.",
+        "Divide the rice among bowls. Top with chicken and a scoop of street corn. Add extra Cotija, cilantro and lime wedges, plus a drizzle of sour cream and a sprinkle of Tajin or chili powder if desired."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 4 servings.",
+    "Source: alrightwithme.com"
+  ]
+}

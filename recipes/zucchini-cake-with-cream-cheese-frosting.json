@@ -1,0 +1,52 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "zucchini-cake-with-cream-cheese-frosting",
+  "title": "Zucchini Cake with Cream Cheese Frosting",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Cake",
+      "ingredients": [
+        "1 1/2 cups all-purpose flour",
+        "1 1/4 cups granulated sugar",
+        "1/2 cup sweetened flaked coconut",
+        "2 tsp baking soda",
+        "2 tsp ground cinnamon",
+        "1 tsp salt",
+        "Freshly grated nutmeg to taste (optional)",
+        "1 pinch ginger (optional)",
+        "3 Tbsp vegetable oil",
+        "2 large eggs",
+        "1 tsp vanilla",
+        "2 cups grated unpeeled zucchini (seed it if large)",
+        "1 (20 oz) can crushed pineapple in juice, drained (save the juice)"
+      ],
+      "directions": [
+        "Preheat the oven to 350°F. Spray a 9x13 pan.",
+        "Combine the flour, sugar, coconut, baking soda, cinnamon, salt, nutmeg and ginger.",
+        "Beat the oil, eggs and vanilla, and add to the flour mixture with the zucchini and pineapple. Keep stirring; it seems dry at first. Add a little pineapple juice if it stays dry.",
+        "Bake 30-35 minutes, until a tester comes out clean. Cool completely."
+      ]
+    },
+    {
+      "name": "Cream Cheese Frosting",
+      "ingredients": [
+        "8 oz cream cheese",
+        "2 Tbsp butter, softened",
+        "2 cups powdered sugar",
+        "2 tsp vanilla extract",
+        "Splash of milk or pineapple juice if needed"
+      ],
+      "directions": [
+        "Beat the cream cheese and butter until fluffy. Beat in the powdered sugar, then the vanilla. Spread on the cooled cake.",
+        "Store covered in the refrigerator."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 16 servings.",
+    "Source: Deborah Harroun, tasteandtellblog.com"
+  ]
+}

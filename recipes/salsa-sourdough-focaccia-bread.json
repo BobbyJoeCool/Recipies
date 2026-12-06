@@ -1,0 +1,40 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "salsa-sourdough-focaccia-bread",
+  "title": "Salsa Sourdough Focaccia Bread",
+  "category": "Breads & Rolls",
+  "contributor": null,
+  "preheatF": 425,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "200 grams warm water (3/4 cup + 1 Tbsp)",
+        "200 grams salsa, warmed (3/4 cup + 1 Tbsp)",
+        "10 grams garlic salt (1 1/2 tsp)",
+        "150 grams sourdough starter (2/3 cup)",
+        "500 grams bread flour (3 1/2 cups)",
+        "60 grams olive oil (1/4 cup), divided",
+        "105 grams pepper jack cheese, shredded (1 cup), optional",
+        "Optional toppings: pickled red onions, cherry tomatoes, coarse sea salt"
+      ],
+      "directions": [
+        "In a 2-quart straight-sided container or large bowl, mix the water, salsa, active starter and garlic salt. Add the flour and mix until shaggy with no dry flour. Cover and rest 30 minutes in a warm spot (about 75°F).",
+        "Do 3 sets of stretch-and-folds, 30 minutes apart: with a damp hand, lift one side until it resists, fold it over, turn the bowl a quarter turn and repeat on all four sides.",
+        "Let the dough rise covered in a warm spot until it grows by about 50%, around 5 hours from mixing at 75°F.",
+        "Grease a 9x13 pan with 2 Tbsp olive oil. Put the dough in and flip once to coat. Cover and let it rest somewhere warm until puffy and doubled, about 3 hours at 75°F.",
+        "When puffy, preheat the oven to 425°F.",
+        "Drizzle the remaining 2 Tbsp olive oil on top. Add the cheese, tomatoes and onions, and dimple the dough down to the bottom of the pan with your fingers.",
+        "Bake about 35 minutes, until golden brown and at least 190°F inside.",
+        "Remove from the pan and cool on a rack."
+      ]
+    }
+  ],
+  "notes": [
+    "Use a fresh, watery salsa; thick salsa makes the flour hard to mix in. Warm cold salsa in the microwave first. For next-day baking, refrigerate the dough once it's in the pan and let it come to room temperature and get puffy before baking.",
+    "Source: Emily Christensen, countryroadssourdough.com"
+  ],
+  "tags": [
+    "sourdough"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "mamaw-emilys-strawberry-cake",
+  "title": "Mamaw Emily's Strawberry Cake",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Cake",
+      "ingredients": [
+        "1 package white cake mix (regular size)",
+        "1 package (3 oz) strawberry gelatin",
+        "3 Tbsp sugar",
+        "3 Tbsp all-purpose flour",
+        "1 cup water",
+        "1/2 cup canola oil",
+        "2 large eggs, room temperature",
+        "1 cup finely chopped strawberries"
+      ],
+      "directions": [
+        "Preheat the oven to 350°F. Line the bottoms of 2 greased 8-inch round pans with parchment and grease the parchment.",
+        "Combine the cake mix, gelatin, sugar and flour. Add the water, oil and eggs; beat on low 30 seconds, then medium 2 minutes. Fold in the strawberries and pour into the pans.",
+        "Bake 25-30 minutes, until a toothpick comes out clean. Cool 10 minutes, then turn out onto racks, peel off the paper, and cool completely."
+      ]
+    },
+    {
+      "name": "Frosting",
+      "ingredients": [
+        "1/2 cup butter, softened",
+        "1/2 cup crushed strawberries",
+        "4 1/2-5 cups confectioners' sugar"
+      ],
+      "directions": [
+        "Beat the butter until creamy. Beat in the crushed strawberries, then enough confectioners' sugar for the consistency you want.",
+        "Spread between the layers and over the top and sides."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 12 servings.",
+    "Source: Jennifer Bruce, Taste of Home"
+  ]
+}

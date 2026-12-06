@@ -1,0 +1,37 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "homemade-biscuits",
+  "title": "Homemade Biscuits",
+  "category": "Breads & Rolls",
+  "contributor": null,
+  "preheatF": 425,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 cups all-purpose flour (250 g)",
+        "1 Tbsp baking powder",
+        "1 Tbsp granulated sugar",
+        "1 tsp salt",
+        "6 Tbsp unsalted butter, very cold (85 g)",
+        "3/4 cup whole milk (177 ml); buttermilk or 2% also work"
+      ],
+      "directions": [
+        "For best results, chill the butter in the freezer for 10-20 minutes before starting.",
+        "Preheat the oven to 425°F and line a cookie sheet with parchment paper.",
+        "Combine flour, baking powder, sugar and salt in a large bowl and mix well.",
+        "Cut the butter into the flour with a pastry cutter, or (preferred) shred it on a box grater and stir it in, until the mixture looks like coarse crumbs.",
+        "Add the milk and stir with a wooden spoon just until combined. Don't overwork it.",
+        "Turn the dough onto a well-floured surface and gently work it together with your hands, adding flour if it's too sticky.",
+        "Fold the dough in half over itself and flatten gently with your hands. Rotate 90 degrees and fold again. Repeat 5-6 times without overworking.",
+        "With your hands (not a rolling pin), flatten the dough to 1 inch thick. Dust a 2 3/4-inch round cutter with flour.",
+        "Press the cutter straight down, making close cuts, and set the biscuits less than 1/2 inch apart on the baking sheet. Re-work the scraps gently to get at least 6 biscuits.",
+        "Bake at 425°F for 12 minutes, until the tops just start to turn golden. Brush with melted salted butter right out of the oven if desired."
+      ]
+    }
+  ],
+  "notes": [
+    "Recipe can be doubled to make 12 biscuits.",
+    "Source: Sam Merritt, sugarspunrun.com"
+  ]
+}

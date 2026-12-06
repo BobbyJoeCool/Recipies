@@ -1,0 +1,43 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "chipotle-brown-sugar-bacon-sourdough-bread",
+  "title": "Chipotle Brown Sugar Bacon Sourdough Bread",
+  "category": "Breads & Rolls",
+  "contributor": null,
+  "preheatF": 400,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "8 oz bacon",
+        "1 1/2 cups (360 g) water",
+        "1/2 cup (100 g) active sourdough starter",
+        "4 cups (480 g) bread flour",
+        "3 1/2 tsp (10 g) Diamond Crystal kosher salt (1 3/4 tsp if using Morton's or table salt)",
+        "1/4 cup brown sugar",
+        "1 Tbsp chipotle chili powder",
+        "1 Tbsp flour",
+        "Rice flour for the proofing basket",
+        "2 ice cubes for steam"
+      ],
+      "directions": [
+        "Feed the starter 6-12 hours before mixing so it's bubbly and active.",
+        "Preheat the oven to 400°F. Bake the bacon in a single layer on a parchment-lined sheet 15-20 minutes until crispy. Drain, cool and chop.",
+        "In a large bowl, whisk the water and starter. Add the bread flour and salt and mix until a sticky dough forms with no dry flour. Cover and rest 20 minutes.",
+        "With wet hands, flatten the dough and sprinkle on 1/4 of the bacon. Stretch one side up and fold it over; rotate the bowl and repeat. Rest 15 minutes. Repeat 3 more times (4 rounds total), adding bacon each round.",
+        "Cover and let rise at room temperature until nearly doubled, bubbly and airy, about 4-12 hours depending on the kitchen and starter.",
+        "Mix the brown sugar, chipotle powder and 1 Tbsp flour.",
+        "Turn the dough onto a lightly floured surface and stretch into a large rectangle. Sprinkle the chipotle sugar over it, leaving a 1/2-inch border. Roll up tightly from a short edge, tucking the sides. Pinch the seams and shape into a round or oval.",
+        "Dust a proofing basket (or towel-lined bowl) with rice flour. Place the dough seam side up, cover and refrigerate 12-16 hours.",
+        "Preheat the oven to 450°F with a lidded Dutch oven inside; heat 30 minutes more once it reaches temperature.",
+        "Flip the dough onto parchment and score. Put 2 ice cubes in the hot Dutch oven, add the dough, cover and bake 45 minutes. Uncover and bake about 5 minutes more to the color you like."
+      ]
+    }
+  ],
+  "notes": [
+    "Source: Ashley Petrie"
+  ],
+  "tags": [
+    "sourdough"
+  ]
+}

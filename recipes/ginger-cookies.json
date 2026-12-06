@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "ginger-cookies",
+  "title": "Ginger Cookies",
+  "category": "Desserts",
+  "contributor": "Esther Pries",
+  "preheatF": 400,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup shortening",
+        "2 cups sugar",
+        "2 eggs, beaten",
+        "1 cup sorghum",
+        "1/2 tsp salt",
+        "5 1/2 cups flour",
+        "1 tsp ginger",
+        "1 tsp baking soda",
+        "1 tsp nutmeg"
+      ],
+      "directions": [
+        "Mix all together. If the dough isn't stiff enough, add a little more flour.",
+        "Form into balls and flatten with a fork.",
+        "Bake at 400°F for 7-9 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

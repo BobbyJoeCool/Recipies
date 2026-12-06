@@ -1,0 +1,29 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "pancakes-russ-bradley",
+  "title": "Pancakes",
+  "category": "Miscellaneous",
+  "contributor": "Russ Bradley",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 eggs, beaten",
+        "2 cups milk or buttermilk",
+        "1 tsp vinegar per cup of milk",
+        "2 cups flour",
+        "1/4 tsp salt",
+        "1 tsp baking soda",
+        "2 tbsp sugar",
+        "2 tbsp oil"
+      ],
+      "directions": [
+        "Mix all together."
+      ]
+    }
+  ],
+  "notes": [
+    "\"Dad's Pancakes\" on the binder's contents page."
+  ]
+}

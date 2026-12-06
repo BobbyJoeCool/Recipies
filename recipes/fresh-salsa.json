@@ -1,0 +1,28 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "fresh-salsa",
+  "title": "Fresh Salsa",
+  "category": "Canning",
+  "contributor": "Grandma Evelyn Kahl",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "3-4 good-size ripe tomatoes, chopped",
+        "3-4 green onions, sliced, including the tops",
+        "1 can diced green chilies",
+        "Black olives",
+        "3 tbsp olive oil",
+        "1 1/2 tbsp vinegar",
+        "1 tsp salt",
+        "A few drops of Tabasco sauce, to taste"
+      ],
+      "directions": [
+        "Mix all together and put in a container.",
+        "Keep refrigerated."
+      ]
+    }
+  ],
+  "notes": []
+}

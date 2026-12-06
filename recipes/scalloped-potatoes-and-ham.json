@@ -1,0 +1,41 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "scalloped-potatoes-and-ham",
+  "title": "Scalloped Potatoes and Ham",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 Tbsp butter, plus more for the pan",
+        "1 yellow onion, chopped",
+        "3 cups diced ham",
+        "1 1/2 cups half-and-half",
+        "1 1/2 cups heavy cream",
+        "1/4 cup flour",
+        "Black pepper to taste",
+        "3 lb russet or Yukon Gold potatoes, washed well",
+        "1 cup grated cheddar cheese",
+        "1 cup grated Monterey Jack cheese",
+        "Chopped parsley (optional)"
+      ],
+      "directions": [
+        "Preheat the oven to 350°F. Butter a large casserole dish.",
+        "Heat the butter in a large skillet. Cook the onion until it starts to turn translucent, 1-2 minutes. Add the ham and cook until heated through, 3-4 minutes. Set aside.",
+        "Microwave the half-and-half and cream for a minute or so until no longer cold. Whisk in the flour and pepper until combined. (Add salt sparingly; the ham and cheese are salty.)",
+        "Combine the two cheeses.",
+        "Slice the potatoes 1/8 inch thick (very thin).",
+        "Layer potatoes, ham and onion, cheese, and cream mixture. Repeat 3 times.",
+        "Cover the dish with foil and bake 40 minutes.",
+        "Uncover and bake 20 minutes more."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 12 servings.",
+    "May take longer for the potatoes to get tender.",
+    "Source: Ree Drummond, thepioneerwoman.com"
+  ]
+}

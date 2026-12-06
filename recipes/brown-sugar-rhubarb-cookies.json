@@ -1,0 +1,39 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "brown-sugar-rhubarb-cookies",
+  "title": "Brown Sugar Rhubarb Cookies",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 375,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup light brown sugar",
+        "1/2 cup butter, softened",
+        "1 tsp vanilla extract",
+        "1 large egg",
+        "1 3/4 cups all-purpose flour",
+        "1 tsp cinnamon",
+        "1/2 tsp salt",
+        "1/2 tsp baking soda",
+        "1/2 tsp baking powder",
+        "1 cup finely diced rhubarb"
+      ],
+      "directions": [
+        "Preheat the oven to 375°F.",
+        "Beat the brown sugar, butter, vanilla and egg with an electric mixer.",
+        "Add the flour, cinnamon, salt, baking soda and baking powder and beat until a dough forms.",
+        "Add the rhubarb and beat again.",
+        "Scoop 1-inch balls onto a parchment-lined baking sheet.",
+        "Bake 12-14 minutes until baked through.",
+        "Cool on the sheet 2 minutes, then move to a wire rack."
+      ]
+    }
+  ],
+  "notes": [
+    "Juicy rhubarb may need a little more flour, which can change the bake time. Store airtight up to 3 days, or freeze up to 30 days. Makes 24 cookies.",
+    "Handwritten note: \"Amazing.\"",
+    "Source: Hot Eats and Cool Reads"
+  ]
+}

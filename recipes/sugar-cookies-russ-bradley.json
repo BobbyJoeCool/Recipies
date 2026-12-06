@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sugar-cookies-russ-bradley",
+  "title": "Sugar Cookies",
+  "category": "Desserts",
+  "contributor": "Russ Bradley",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2/3 cup butter",
+        "3/4 cup sugar",
+        "1 tsp vanilla",
+        "1 egg",
+        "4 tsp milk",
+        "2 cups flour",
+        "1 1/2 tsp baking powder",
+        "1/4 tsp salt"
+      ],
+      "directions": [
+        "Mix the butter, sugar, and vanilla together. Add the egg and mix, then stir in the milk.",
+        "Add the dry ingredients. Chill the dough.",
+        "Roll out to 1/8 inch and cut into shapes.",
+        "Bake on a greased cookie sheet at 350°F for 6-8 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}

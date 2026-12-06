@@ -1,0 +1,40 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "smoked-cheesy-potatoes",
+  "title": "Smoked Cheesy Potatoes",
+  "category": "Soups, Salads & Veggies",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "5 lb red potatoes",
+        "1 lb bacon",
+        "32 oz cheddar cheese",
+        "8 oz medium cheddar cheese",
+        "1/2 white onion",
+        "1 cup mayonnaise",
+        "1 cup sour cream",
+        "Fresh ground garlic salt",
+        "Fresh ground pepper"
+      ],
+      "directions": [
+        "Bring a stockpot of water, big enough for all 5 lb of potatoes, to a boil.",
+        "Wash the potatoes and add them once the water is at a rolling boil.",
+        "When the potatoes are done, drain them and let them cool in a strainer.",
+        "While they cool, slice and cook the bacon. Leave it a little underdone, since it cooks more in the smoker.",
+        "Cut the cooled potatoes into chunks and put them in a large bowl.",
+        "Cut the blocks of cheese into about 1/2-inch cubes.",
+        "Add the bacon and cheese to the potatoes and stir until well mixed.",
+        "Add the remaining ingredients and stir well.",
+        "Spray a 4.8-quart (10x15) baking pan and spread the potato mixture in it.",
+        "Smoke at 250°F for 85 minutes."
+      ]
+    }
+  ],
+  "notes": [
+    "Equipment: pellet grill, 10x15 Pyrex dish, stockpot, strainer. Makes 12 servings.",
+    "Source: Guy Who Grills (thatguywhogrills.com)"
+  ]
+}

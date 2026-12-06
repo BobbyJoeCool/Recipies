@@ -1,0 +1,36 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sourdough-discard-crackers",
+  "title": "Sourdough Discard Crackers",
+  "category": "Appetizers",
+  "contributor": null,
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "200 grams sourdough discard (1 cup, stirred and unfed)",
+        "2 Tbsp unsalted butter, melted",
+        "1/4 tsp fine sea salt",
+        "Seasonings to taste: flaky sea salt, everything bagel seasoning, sesame seeds, etc."
+      ],
+      "directions": [
+        "Preheat the oven to 350°F and line a baking sheet with parchment paper.",
+        "Melt the butter in a large measuring cup or bowl and let it cool until just lukewarm. Add the sourdough discard and salt and stir with a spatula until well combined.",
+        "Pour the mixture onto the parchment and use an offset spatula to spread it into a thin, even layer that is almost transparent (about 13x11 inches).",
+        "Lightly sprinkle the top with flaky salt and seasonings. Don't add too much salt; the crackers are thin and get salty quickly.",
+        "Bake 10 minutes, then remove from the oven and use a pizza cutter to score into bite-size squares.",
+        "Return to the oven and bake another 15-20 minutes, until golden and hardened. If they aren't firm, they were probably spread too thick; keep baking until firm when tapped.",
+        "Let cool on the baking sheet to dry out fully. Store in an airtight container or zip bag."
+      ]
+    }
+  ],
+  "notes": [
+    "Tip: set the measuring cup with the butter on a kitchen scale, zero it, then add 200 g discard.",
+    "Topping ideas: seeds (sunflower, sesame, chia, flax, poppy), everything bagel seasoning, salt and pepper, finely grated cheddar or parmesan, dried herbs.",
+    "Source: Natasha Kravchuk, natashaskitchen.com"
+  ],
+  "tags": [
+    "sourdough"
+  ]
+}

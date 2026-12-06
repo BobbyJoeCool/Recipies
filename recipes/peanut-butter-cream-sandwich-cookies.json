@@ -1,0 +1,44 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "peanut-butter-cream-sandwich-cookies",
+  "title": "Peanut Butter Cream Sandwich Cookies",
+  "category": "Desserts",
+  "contributor": "Brittney Bradley",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Cookies",
+      "ingredients": [
+        "1/2 cup chunky peanut butter",
+        "1/2 cup margarine",
+        "1 cup packed brown sugar",
+        "1 egg",
+        "1 tsp vanilla",
+        "1 tsp baking soda",
+        "1/8 tsp salt",
+        "1 1/4 cups flour",
+        "Sugar, for the fork"
+      ],
+      "directions": [
+        "Preheat oven to 350°F.",
+        "Mix peanut butter, margarine, brown sugar, egg, and vanilla. Add baking soda, salt, and flour and mix well.",
+        "Drop teaspoonfuls of dough on a greased pan. Flatten in a crisscross with a fork dipped in sugar.",
+        "Bake 7 to 8 minutes. Cool."
+      ]
+    },
+    {
+      "name": "Frosting",
+      "ingredients": [
+        "3/4 cup chunky peanut butter",
+        "3/4 cup marshmallow creme",
+        "3 tbsp milk",
+        "3 tbsp powdered sugar"
+      ],
+      "directions": [
+        "Mix the frosting.",
+        "Frost the cooled cookies and put them together in pairs."
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,51 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "rhubarb-custard-dairy-bar-delight",
+  "title": "Rhubarb Custard Dairy Bar Delight",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": "Crust",
+      "ingredients": [
+        "1 cup soft butter",
+        "2 cups flour",
+        "4 tbsp sugar"
+      ],
+      "directions": [
+        "Grease a 9x13 pan. Mix the crust ingredients and pat into the pan.",
+        "Bake 10 minutes at 350°F."
+      ]
+    },
+    {
+      "name": "Custard",
+      "ingredients": [
+        "5 cups finely chopped rhubarb",
+        "6 egg yolks or 3 whole eggs",
+        "2 cups sugar",
+        "7 tbsp flour",
+        "1/4 tsp salt",
+        "1 cup cream or evaporated milk"
+      ],
+      "directions": [
+        "When the crust has cooled slightly, spread the rhubarb over it.",
+        "Beat egg yolks, sugar, flour, salt, and cream until well blended. Pour over the rhubarb.",
+        "Bake for 50 minutes. Cool thoroughly."
+      ]
+    },
+    {
+      "name": "Topping",
+      "ingredients": [
+        "8 oz cream cheese, softened",
+        "1/2 tsp vanilla",
+        "1/2 cup sugar"
+      ],
+      "directions": [
+        "Beat the topping ingredients together and spread over the cooled dessert.",
+        "Refrigerate."
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,32 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "easy-flaky-butter-pie-crust",
+  "title": "Easy Flaky Butter Pie Crust",
+  "category": "Miscellaneous",
+  "contributor": null,
+  "preheatF": 425,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "2 1/2 cups (325 g) all-purpose flour, spooned and leveled",
+        "1 tsp kosher salt (or 1/2 tsp fine sea salt)",
+        "1 Tbsp sugar (optional)",
+        "1 cup (230 g) very cold unsalted butter, cut into 1/2-inch cubes",
+        "6-8 Tbsp ice water, or more as needed"
+      ],
+      "directions": [
+        "Food processor: pulse 1 1/2 cups of the flour with the salt and sugar 2-3 times. Scatter the butter over it and process until a paste starts to form, about 15 seconds. Scrape the bowl, add the remaining 1 cup flour and pulse 4-5 times until it looks broken up and a little crumbly.",
+        "By hand: stir 1 1/2 cups flour, salt and sugar. Toss in the butter, then cut it in with a pastry blender until it looks like coarse bread crumbs (1-2 minutes). Add the remaining 1 cup flour and work it in about 20 seconds, until crumbly with pea-size pieces.",
+        "Move to a bowl and sprinkle on 4 Tbsp ice water. Press the dough into itself with a spatula. If a pinch holds together it's ready; if not, add 2-4 Tbsp more water.",
+        "Form into a ball, cut in half and shape 2 disks. Wrap and chill at least 1 hour (up to 2 days), or freeze up to 3 months.",
+        "To roll: let a disk sit 5 minutes, then roll on a floured surface to a 12-inch circle about 1/8 inch thick. Transfer to the dish, trim to 1/2 inch past the edge, fold under and crimp. Chill 20 minutes before baking.",
+        "To blind bake: heat the oven to 425°F with a baking sheet inside. Prick the crust, line with foil, fill with pie weights or dried beans and chill 30 minutes. Put it on the hot sheet, lower the oven to 400°F and bake 20-30 minutes for fully baked (5-10 for partly baked). For shine, brush with 1 egg yolk whisked with 1 Tbsp cream and bake 3-5 minutes more."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes one 9-inch double crust.",
+    "Source: inspiredtaste.net"
+  ]
+}

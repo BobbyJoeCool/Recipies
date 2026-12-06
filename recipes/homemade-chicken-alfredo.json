@@ -1,0 +1,53 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "homemade-chicken-alfredo",
+  "title": "Homemade Chicken Alfredo",
+  "category": "Entrees",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": "Chicken",
+      "ingredients": [
+        "1 lb boneless skinless chicken breasts",
+        "1 tsp Italian seasoning",
+        "3/4 tsp kosher salt",
+        "1/4 tsp pepper",
+        "2 Tbsp extra-virgin olive oil",
+        "1 Tbsp butter"
+      ],
+      "directions": []
+    },
+    {
+      "name": "Sauce",
+      "ingredients": [
+        "1/2 cup butter",
+        "2 cups heavy whipping cream",
+        "4 oz cream cheese",
+        "1/2 tsp minced garlic",
+        "1 tsp garlic powder",
+        "1 tsp Italian seasoning",
+        "1/4 tsp salt",
+        "1/4 tsp pepper",
+        "1 cup grated parmesan cheese",
+        "1 lb fettuccine noodles"
+      ],
+      "directions": [
+        "Boil the fettuccine in salted water until al dente, about 10 minutes. Save 1/2 cup of the cooking water, then drain well.",
+        "Season the chicken with the Italian seasoning, salt and pepper. Warm the olive oil in a large nonstick skillet over medium-high heat.",
+        "Add the chicken and leave it undisturbed 5-7 minutes until golden on the bottom.",
+        "Flip and add 1 Tbsp butter between the pieces. Cook 5-7 minutes more, to 165°F inside.",
+        "Rest the chicken 3 minutes, slice 1/2 inch thick, and tent with foil.",
+        "In a medium saucepan, whisk the butter, cream and cream cheese over medium heat until melted.",
+        "Add the garlic, garlic powder, Italian seasoning, salt and pepper and whisk until smooth. Add the parmesan.",
+        "Simmer 3-5 minutes until it starts to thicken.",
+        "Take off the heat and toss right away with the fettuccine.",
+        "Serve the pasta topped with chicken slices. Garnish with parsley, more parmesan and pepper if desired."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 4 servings.",
+    "Source: Kasey Schwartz, allthingsmamma.com"
+  ]
+}

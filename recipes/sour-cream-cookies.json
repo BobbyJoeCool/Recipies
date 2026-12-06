@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sour-cream-cookies",
+  "title": "Sour Cream Cookies",
+  "category": "Desserts",
+  "contributor": "Brenda Bradley",
+  "preheatF": 325,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1/2 cup sour cream",
+        "1/2 cup butter",
+        "1 cup sugar",
+        "1 tsp baking soda",
+        "1 egg",
+        "1 tsp vanilla",
+        "2 cups flour",
+        "1 tsp baking powder",
+        "1/4 tsp salt"
+      ],
+      "directions": [
+        "Cream sour cream, butter, and sugar.",
+        "Add remaining ingredients and stir well.",
+        "Drop on a cookie sheet. Bake at 325°F for 10-12 minutes or until done."
+      ]
+    }
+  ],
+  "notes": []
+}

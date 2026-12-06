@@ -1,0 +1,38 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "frosted-creams",
+  "title": "Frosted Creams",
+  "category": "Desserts",
+  "contributor": "Helen Bradley",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 1/2 cups raisins",
+        "3 cups water",
+        "1 cup sugar",
+        "1/2 cup brown sugar",
+        "1 cup butter",
+        "2 eggs",
+        "1 cup raisin juice (saved from boiling the raisins)",
+        "3 cups flour",
+        "1 1/2 tsp baking soda",
+        "1 tsp baking powder",
+        "1/2 tsp nutmeg",
+        "1/2 tsp cloves",
+        "2 tsp cinnamon",
+        "Walnuts (optional)"
+      ],
+      "directions": [
+        "Boil raisins in the water for 5 minutes. Drain, saving 1 cup of the juice.",
+        "Cream sugars, butter, and eggs together. Mix with the dry ingredients.",
+        "Add the raisin juice and raisins and mix well.",
+        "Bake at 350°F for 30 minutes."
+      ]
+    }
+  ],
+  "notes": [
+    "Helen Bradley is Russ's mom."
+  ]
+}

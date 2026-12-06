@@ -1,0 +1,32 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "ring-pickles",
+  "title": "Ring Pickles",
+  "category": "Canning",
+  "contributor": "Grandma Schwerin",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "4 qt large cucumbers, peeled and sliced",
+        "1 3/4 cups pickling salt",
+        "1 cup vinegar",
+        "1 tbsp alum",
+        "8 cups sugar",
+        "2 pt vinegar",
+        "2 cinnamon sticks, broken in pieces",
+        "1 oz celery seed"
+      ],
+      "directions": [
+        "Cover the cucumbers and salt with water in a bowl, cover with a plate, and let stand three days.",
+        "On the fourth day, drain and cover with cold water. Let stand another three days.",
+        "On the seventh day, drain and simmer on low heat for two hours in 1 cup vinegar, the alum, and enough water to cover. Drain well.",
+        "Tie the cinnamon and celery seed in a cloth bag. Bring the sugar, 2 pints vinegar, and spice bag to a boil, then pour over the pickles.",
+        "Drain the pickles (saving the syrup) two mornings in succession, reheating the syrup and pouring it back over.",
+        "On the third day, heat the pickles in the syrup, put in jars, and seal."
+      ]
+    }
+  ],
+  "notes": []
+}

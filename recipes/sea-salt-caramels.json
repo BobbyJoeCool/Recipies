@@ -1,0 +1,35 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sea-salt-caramels",
+  "title": "Sea Salt Caramels",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 cup unsalted butter",
+        "2 1/2 cups light brown sugar, firmly packed",
+        "1/4 tsp coarse sea salt, plus more for finishing",
+        "1 cup light corn syrup",
+        "1 (14 oz) can Eagle Brand sweetened condensed milk",
+        "1 Tbsp vanilla paste or vanilla extract"
+      ],
+      "directions": [
+        "Line a 9x13 jelly pan with parchment (not wax paper) and coat the parchment with soft butter.",
+        "Melt the butter in a large heavy-bottomed pot over medium heat.",
+        "In a bowl, combine the sugar, salt, corn syrup and condensed milk.",
+        "When the butter is melted, add the sugar mixture. Raise the heat to medium-high until it boils (10-15 minutes).",
+        "Once boiling, turn to medium, clip on a candy thermometer and stir constantly to firm ball stage (245-248°F), 20-30 minutes. It should be thick and deep caramel colored.",
+        "Remove from heat and stir in the vanilla (it will bubble up).",
+        "Pour into the pan right away. After 20-30 minutes, sprinkle with finishing sea salt.",
+        "Cool overnight. Lift out, cut into 1-inch squares (a pizza cutter works best) and wrap in wax candy wrappers."
+      ]
+    }
+  ],
+  "notes": [
+    "Equipment: large heavy-bottomed pan, candy thermometer, heatproof spatula, 9x13 pan. Makes about 130 caramels. Keeps 6 weeks at room temperature or 3 months frozen.",
+    "Source: Candice @EatMoreCakeByCandice, via Eagle Brand"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "french-dressing",
+  "title": "French Dressing",
+  "category": "Miscellaneous",
+  "contributor": "Grandma Evelyn Kahl",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 can Campbell's tomato soup",
+        "1 1/3 cups sugar",
+        "1/2 cup vinegar",
+        "1 tsp celery salt (optional)",
+        "1 cup ketchup",
+        "1 cup salad oil",
+        "1 tsp garlic salt or powder"
+      ],
+      "directions": [
+        "Mix well.",
+        "Refrigerate."
+      ]
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "canning-salsa",
+  "title": "Canning Salsa",
+  "category": "Canning",
+  "contributor": "Kristie Leistikow",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 gallon chopped tomatoes (5 lbs)",
+        "2-4 yellow onions, diced",
+        "2 large green bell peppers",
+        "3/4 cup sugar",
+        "1/4 cup salt",
+        "1 cup white vinegar",
+        "12 oz can tomato paste",
+        "6 cloves garlic",
+        "1 tsp black pepper",
+        "Red chilis and hot peppers to taste"
+      ],
+      "directions": [
+        "Mix everything together and boil 30-40 minutes.",
+        "Pour the boiling salsa into jars and put on hot lids. Tip the jars upside down to seal."
+      ]
+    }
+  ],
+  "notes": []
+}

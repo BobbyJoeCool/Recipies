@@ -1,0 +1,24 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "easy-sweet-pickles",
+  "title": "Easy Sweet Pickles",
+  "category": "Canning",
+  "contributor": "Grandma Evelyn Kahl",
+  "preheatF": null,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "1 qt jar hamburger-sliced dill pickles",
+        "1 cup sugar"
+      ],
+      "directions": [
+        "Drain the pickles and add the sugar to the jar. Shake to get the sugar around all the pickles.",
+        "Refrigerate and shake every day to dissolve the sugar."
+      ]
+    }
+  ],
+  "notes": [
+    "The longer they sit, the crisper they get."
+  ]
+}

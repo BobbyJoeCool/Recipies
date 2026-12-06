@@ -1,0 +1,52 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "sourdough-cosmic-brownies",
+  "title": "Sourdough Cosmic Brownies",
+  "category": "Desserts",
+  "contributor": null,
+  "preheatF": 320,
+  "components": [
+    {
+      "name": "Brownies",
+      "ingredients": [
+        "150 g all-purpose flour",
+        "380 g white sugar",
+        "65 g cocoa powder",
+        "3 g salt",
+        "3 g baking powder",
+        "125 g chocolate chips (semi-sweet)",
+        "130 g butter, melted",
+        "2 eggs (large; use 3 if small)",
+        "5 g vanilla extract",
+        "120 g sourdough starter (unfed or active)"
+      ],
+      "directions": [
+        "Preheat the oven to 320°F (160°C). Grease the pan or line it with parchment.",
+        "Whisk all the dry ingredients together, making sure the chocolate chips are well distributed.",
+        "In a separate bowl, whisk the wet ingredients.",
+        "Pour the wet into the dry and gently mix with a spatula.",
+        "Spread in the pan and bake 35 minutes at 320°F."
+      ]
+    },
+    {
+      "name": "Chocolate Ganache Topping",
+      "ingredients": [
+        "130 g heavy whipping cream",
+        "250 g semi-sweet chocolate chips",
+        "100 g mini M&M's (or candy-coated chocolate chips)"
+      ],
+      "directions": [
+        "Let the brownies cool about an hour first.",
+        "Microwave the chocolate chips and cream together about 1 1/2 minutes, then whisk into a glossy ganache.",
+        "Pour over the brownies, top with the mini M&M's, and chill 2 hours before slicing."
+      ]
+    }
+  ],
+  "notes": [
+    "Makes 9.",
+    "Source: Kate Freebairn, pantrymama.com"
+  ],
+  "tags": [
+    "sourdough"
+  ]
+}

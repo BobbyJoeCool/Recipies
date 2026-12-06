@@ -1,0 +1,31 @@
+{
+  "$schema": "../recipe.schema.json",
+  "id": "pumpkin-bars-grandma-lois",
+  "title": "Pumpkin Bars",
+  "category": "Desserts",
+  "contributor": "Grandma Lois",
+  "preheatF": 350,
+  "components": [
+    {
+      "name": null,
+      "ingredients": [
+        "4 eggs",
+        "2 cups sugar",
+        "1 cup oil",
+        "2 cups pumpkin (2 cans)",
+        "1 tsp ginger (optional)",
+        "2 cups flour",
+        "2 tsp baking powder",
+        "1 tsp baking soda",
+        "1 tsp cinnamon",
+        "1/2 tsp cloves (optional)"
+      ],
+      "directions": [
+        "Combine all ingredients and mix well.",
+        "Spread in a greased 15 1/2 x 10 1/2 jelly roll pan.",
+        "Bake at 350°F for 25 minutes."
+      ]
+    }
+  ],
+  "notes": []
+}
