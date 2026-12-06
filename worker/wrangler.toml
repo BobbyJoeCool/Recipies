@@ -14,7 +14,7 @@ compatibility_date = "2026-12-01"
 # main domain's iCloud mail records.
 FROM_ADDRESS = "recipes@mail.bobbyjoecool.dev"
 # Pages allowed to submit (comma-separated, exact origins).
-ALLOWED_ORIGINS = "https://recipes.bobbyjoecool.dev,http://localhost:8000"
+ALLOWED_ORIGINS = "https://recipies.bobbyjoecool.dev,https://recipes.bobbyjoecool.dev,http://localhost:8000"
 
 # Slows down passcode guessing: 10 submissions per minute per IP address.
 [[ratelimits]]

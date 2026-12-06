@@ -4,7 +4,8 @@
   const CFG = window.SITE_CONFIG || {};
   const { esc, fullHTML, loadCategories } = window.RecipeRender;
   const DRAFT_KEY = 'recipe-draft-v1';
-  const PASSCODE_KEY = 'recipe-passcode-v1';
+  // Earlier versions saved the passcode here; it's no longer kept on the device.
+  const OLD_PASSCODE_KEY = 'recipe-passcode-v1';
   // Every subject starts with this, so a mail rule can file submissions.
   // Keep in step with SUBJECT_PREFIX in worker/src/index.js.
   const SUBJECT_PREFIX = '[Family Recipe Book]';
@@ -334,15 +335,11 @@
       const res = await fetch(CFG.submitEndpoint, { method: 'POST', body: fd });
       const data = await res.json().catch(() => ({}));
       if (!res.ok) {
-        if (res.status === 401) { try { localStorage.removeItem(PASSCODE_KEY); } catch { /* ignore */ } }
         return showErrors([data.error || `Something went wrong (error ${res.status}). Try again, or use Copy and send it to Bob another way.`]);
       }
-      try { localStorage.setItem(PASSCODE_KEY, val('passcode')); } catch { /* ignore */ }
       clearDraft();
-      const passcode = val('passcode');
       const name = val('submittedBy');
       form.reset();
-      form.elements.passcode.value = passcode;
       form.elements.submittedBy.value = name;
       partsEl.innerHTML = '';
       addPart();
@@ -403,9 +400,7 @@
   document.getElementById('clear').addEventListener('click', () => {
     if (!confirm('Clear the form and start a new one?')) return;
     clearDraft();
-    const passcode = val('passcode');
     form.reset();
-    form.elements.passcode.value = passcode;
     partsEl.innerHTML = '';
     addPart();
     setMode('recipe');
@@ -462,9 +457,7 @@
 
     document.querySelectorAll('[data-direct]').forEach((el) => { el.hidden = !DIRECT; });
     document.querySelectorAll('[data-mailto]').forEach((el) => { el.hidden = DIRECT; });
-    if (DIRECT) {
-      try { form.elements.passcode.value = localStorage.getItem(PASSCODE_KEY) || ''; } catch { /* ignore */ }
-    }
+    try { localStorage.removeItem(OLD_PASSCODE_KEY); } catch { /* ignore */ }
 
     if (!loadDraft()) { addPart(); setMode('recipe'); }
 
