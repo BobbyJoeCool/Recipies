@@ -2,7 +2,7 @@
 
 Live at **https://recipes.bobbyjoecool.dev/**
 
-A static recipe site on GitHub Pages. Family can send recipes from the **Add a recipe** page without a GitHub account, and they arrive by email. Each recipe is its own JSON file in `recipes/`. On every push, a GitHub Action validates all of them, bundles them into one file, and deploys the site. The home page opens on a table of contents grouped by category (or switch to Cards), with search, category filters, and **Sourdough** / **High protein** badge filters. Click a recipe for the full version, or hit **Print** for a clean printout of just that recipe.
+A static recipe site on GitHub Pages. Family can send recipes from the **Add a recipe** page without a GitHub account, and they arrive by email. Each recipe is its own JSON file in `recipes/`. On every push, a GitHub Action validates all of them, bundles them into one file, and deploys the site. The home page opens on a table of contents grouped by category (or switch to Cards), with search, category filters, and **Sourdough** / **Active starter** / **Discard** / **High protein** badge filters. Click a recipe for the full version, or hit **Print** for a clean printout of just that recipe.
 
 ## How it fits together
 
@@ -142,7 +142,7 @@ The **Validate and deploy** action runs automatically. When it goes green (about
 | `components[].ingredients` | yes | List of strings, one per ingredient. |
 | `components[].directions` | yes | List of strings, one per step. They're numbered automatically. |
 | `notes` | yes | List of tips, yield or storage info. Use `[]` for none. |
-| `tags` | no | Badges shown on the recipe and filterable on the site: `"sourdough"`, `"high-protein"`. Leave it out (or `[]`) for none. |
+| `tags` | no | Badges shown on the recipe and filterable on the site: `"sourdough"`, `"active-starter"`, `"discard"`, `"high-protein"`. Sourdough recipes also get `"active-starter"` (rises on fed starter), `"discard"` (uses unfed discard), or both if either works. Leave it out (or `[]`) for none. |
 
 Two recipes with the same title (e.g. two family versions of Banana Pie) just need different ids: `banana-pie.json` and `banana-pie-schwerin.json`.
 
@@ -154,7 +154,7 @@ Tags are optional badges that sit next to the category, e.g. a sourdough loaf is
 "tags": ["sourdough"]
 ```
 
-When creating a recipe with the script, add `--tags sourdough` (or `--tags high-protein`, or both).
+When creating a recipe with the script, add `--tags sourdough discard` (or `--tags high-protein`, or both).
 
 To add a new tag, add it to `TAGS` in `scripts/recipe_config.py` (the key goes in recipe files, the value is the label people see) and to the `tags` enum in `recipe.schema.json`. For a custom badge color, add a `[data-tag="your-tag"]` rule in `styles.css`; otherwise it uses the plain badge color.
 

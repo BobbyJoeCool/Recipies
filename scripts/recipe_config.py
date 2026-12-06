@@ -26,6 +26,8 @@ CATEGORIES = [
 # and to the "tags" enum in recipe.schema.json.
 TAGS = {
     "sourdough": "Sourdough",
+    "active-starter": "Active starter",
+    "discard": "Discard",
     "high-protein": "High protein",
 }
 

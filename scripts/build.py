@@ -87,6 +87,8 @@ def validate(path, r):
                 errs.append(f'unknown tag(s) {", ".join(bad)}; use one of: {", ".join(TAGS)} (add new ones in scripts/recipe_config.py)')
             if len(set(t)) != len(t):
                 errs.append('"tags" lists the same tag twice')
+            elif {"active-starter", "discard"} & set(t) and "sourdough" not in t:
+                errs.append('"active-starter" and "discard" only go on sourdough recipes; add "sourdough" too')
     if "REPLACE" in json.dumps(r):
         errs.append('still contains "REPLACE" placeholder text from the template')
     return errs

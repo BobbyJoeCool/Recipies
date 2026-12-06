@@ -102,6 +102,8 @@
       "items": {
         "enum": [
           "sourdough",
+          "active-starter",
+          "discard",
           "high-protein"
         ]
       },
