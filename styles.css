@@ -205,6 +205,13 @@ dialog::backdrop { background: rgba(30, 20, 12, .5); }
 
 /* ---------- Print ---------- */
 #print-root { display: none; }
+/* Not only in @media print: the iOS home-screen app can print from the screen layout. */
+body.printing #app,
+body.printing dialog { display: none !important; }
+body.printing #print-root { display: block; }
+@media screen {
+  body.printing #print-root { max-width: 820px; margin: 0 auto; background: var(--paper); }
+}
 
 @media print {
   @page { margin: 0.6in; }
