@@ -166,21 +166,41 @@
 
   // ---------- Printing ----------
 
+  // While printing, the page shows only #print-root, on screen as well as on paper.
+  // The iPhone/iPad home-screen app fires `afterprint` (and returns from print())
+  // before it draws the print preview, so tearing down there made it print the
+  // popup over the list. Desktop browsers block in print() until the user is done,
+  // so a late `afterprint` is trusted; otherwise the view stays until the next tap or key.
+  let endPrinting = null;
+
   function printRecipe(id) {
     const r = byId.get(id);
     if (!r) return;
+    if (endPrinting) endPrinting();
     els.printRoot.innerHTML = `<article class="recipe-full">${fullHTML(r, { forPrint: true })}</article>`;
     document.body.classList.add('printing');
     const prevTitle = document.title;
     document.title = `${r.title} – Family Recipe Book`; // becomes the default PDF filename
+    const startedAt = Date.now();
     const cleanup = () => {
       document.body.classList.remove('printing');
       els.printRoot.innerHTML = '';
       document.title = prevTitle;
-      window.removeEventListener('afterprint', cleanup);
+      window.removeEventListener('afterprint', onAfterPrint);
+      document.removeEventListener('pointerdown', cleanup, true);
+      document.removeEventListener('keydown', cleanup, true);
+      endPrinting = null;
     };
-    window.addEventListener('afterprint', cleanup);
+    const onAfterPrint = () => { if (Date.now() - startedAt > 1000) cleanup(); };
+    endPrinting = cleanup;
+    window.addEventListener('afterprint', onAfterPrint);
     window.print();
+    // Listen for the next interaction only after print() returns, so the tap that started it doesn't count.
+    setTimeout(() => {
+      if (endPrinting !== cleanup) return;
+      document.addEventListener('pointerdown', cleanup, true);
+      document.addEventListener('keydown', cleanup, true);
+    }, 0);
   }
 
   // ---------- Events ----------
